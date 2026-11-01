@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, type ComponentRef } from 'react'
 import {
   View,
   Text,
@@ -82,7 +82,7 @@ const { width } = Dimensions.get('window')
 
 export default function OnboardingSlidesScreen({ onGetStarted, onHaveAccount }: Props) {
   const [index, setIndex] = useState(0)
-  const scrollRef = useRef<ScrollView>(null)
+  const scrollRef = useRef<ComponentRef<typeof ScrollView>>(null)
 
   function handleScroll(e: NativeSyntheticEvent<NativeScrollEvent>) {
     const next = Math.round(e.nativeEvent.contentOffset.x / width)

@@ -5,9 +5,14 @@ import { useAuth } from '../../hooks/useAuth'
 
 type IconName = keyof typeof Ionicons.glyphMap
 
+// RN 0.88 widened ColorValue to include null and processed (number) colors; Ionicons accepts neither.
+function iconColor(color: ColorValue): Exclude<ColorValue, number | null> | undefined {
+  return color == null || typeof color === 'number' ? undefined : color
+}
+
 function tabIcon(active: IconName, inactive: IconName) {
   const Icon = ({ color, size, focused }: { color: ColorValue; size: number; focused: boolean }) => (
-    <Ionicons name={focused ? active : inactive} size={size} color={color} />
+    <Ionicons name={focused ? active : inactive} size={size} color={iconColor(color)} />
   )
   Icon.displayName = 'TabBarIcon'
   return Icon
