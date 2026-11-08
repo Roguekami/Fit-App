@@ -183,9 +183,12 @@ export type Database = {
         Row: {
           category: Database["public"]["Enums"]["exercise_category"]
           created_at: string
+          cues: string[]
           description: string | null
+          difficulty: Database["public"]["Enums"]["exercise_difficulty"]
           equipment: string[]
           id: string
+          image_paths: string[]
           loaded_areas: Database["public"]["Enums"]["body_area"][]
           movement_pattern: Database["public"]["Enums"]["movement_pattern"]
           name: string
@@ -193,9 +196,12 @@ export type Database = {
         Insert: {
           category: Database["public"]["Enums"]["exercise_category"]
           created_at?: string
+          cues?: string[]
           description?: string | null
+          difficulty?: Database["public"]["Enums"]["exercise_difficulty"]
           equipment?: string[]
           id?: string
+          image_paths?: string[]
           loaded_areas?: Database["public"]["Enums"]["body_area"][]
           movement_pattern: Database["public"]["Enums"]["movement_pattern"]
           name: string
@@ -203,9 +209,12 @@ export type Database = {
         Update: {
           category?: Database["public"]["Enums"]["exercise_category"]
           created_at?: string
+          cues?: string[]
           description?: string | null
+          difficulty?: Database["public"]["Enums"]["exercise_difficulty"]
           equipment?: string[]
           id?: string
+          image_paths?: string[]
           loaded_areas?: Database["public"]["Enums"]["body_area"][]
           movement_pattern?: Database["public"]["Enums"]["movement_pattern"]
           name?: string
@@ -1326,6 +1335,7 @@ export type Database = {
         | "core"
         | "cardio"
         | "full_body"
+      exercise_difficulty: "beginner" | "intermediate" | "advanced"
       experience_level: "beginner" | "intermediate" | "advanced"
       fasting_end_reason: "planned" | "user_ended" | "aborted_unwell"
       fasting_feeling: "good" | "okay" | "dizzy" | "unwell"
@@ -1544,6 +1554,7 @@ export const Constants = {
         "cardio",
         "full_body",
       ],
+      exercise_difficulty: ["beginner", "intermediate", "advanced"],
       experience_level: ["beginner", "intermediate", "advanced"],
       fasting_end_reason: ["planned", "user_ended", "aborted_unwell"],
       fasting_feeling: ["good", "okay", "dizzy", "unwell"],

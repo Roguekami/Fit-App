@@ -40,7 +40,9 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
-    "otp": "node scripts/dev-otp.mjs"
+    "otp": "node scripts/dev-otp.mjs",
+    "seed:exercises": "node scripts/seed-exercises.ts",
+    "seed:exercise-images": "node scripts/upload-exercise-images.ts"
   },
   "private": true
 }

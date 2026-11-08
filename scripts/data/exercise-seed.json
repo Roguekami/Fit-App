@@ -1,0 +1,3982 @@
+[
+  {
+    "name": "Barbell back squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A loaded squat with the barbell resting across your upper back.",
+    "cues": [
+      "Rest the bar on your upper back, not your neck",
+      "Brace your core before you unrack",
+      "Sit down and back between your hips",
+      "Keep your chest up as you stand",
+      "Drive through your whole foot"
+    ],
+    "image_paths": [
+      "barbell-back-squat/0.jpg",
+      "barbell-back-squat/1.jpg"
+    ],
+    "source_id": "Barbell_Squat",
+    "source_images": [
+      "Barbell_Squat/0.jpg",
+      "Barbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Goblet squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "quads",
+      "glutes",
+      "abs_core"
+    ],
+    "description": "A squat holding a single kettlebell at chest height.",
+    "cues": [
+      "Hold the bell close to your chest",
+      "Keep your elbows tucked in",
+      "Sit straight down between your feet",
+      "Push your knees out over your toes",
+      "Stand up tall without leaning forward"
+    ],
+    "image_paths": [
+      "goblet-squat/0.jpg",
+      "goblet-squat/1.jpg"
+    ],
+    "source_id": "Goblet_Squat",
+    "source_images": [
+      "Goblet_Squat/0.jpg",
+      "Goblet_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Bodyweight squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A squat using only your own bodyweight.",
+    "cues": [
+      "Stand with feet about shoulder width",
+      "Sit back as if reaching for a chair",
+      "Keep your heels flat on the floor",
+      "Lower until your thighs are parallel",
+      "Squeeze your glutes at the top"
+    ],
+    "image_paths": [
+      "bodyweight-squat/0.jpg",
+      "bodyweight-squat/1.jpg"
+    ],
+    "source_id": "Bodyweight_Squat",
+    "source_images": [
+      "Bodyweight_Squat/0.jpg",
+      "Bodyweight_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Chair squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "chair"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A squat to a chair or bench, useful if deep squatting hurts.",
+    "cues": [
+      "Stand just in front of the chair",
+      "Sit back until you lightly touch it",
+      "Keep your weight in your heels",
+      "Stand up without rocking forward",
+      "Control the way down, do not drop"
+    ],
+    "image_paths": [
+      "chair-squat/0.jpg",
+      "chair-squat/1.jpg"
+    ],
+    "source_id": "Chair_Squat",
+    "source_images": [
+      "Chair_Squat/0.jpg",
+      "Chair_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A squat holding a dumbbell in each hand at your sides.",
+    "cues": [
+      "Hold the dumbbells at your sides",
+      "Keep your chest up and core tight",
+      "Sit down between your hips",
+      "Keep your knees tracking over your toes",
+      "Stand up through your heels"
+    ],
+    "image_paths": [
+      "dumbbell-squat/0.jpg",
+      "dumbbell-squat/1.jpg"
+    ],
+    "source_id": "Dumbbell_Squat",
+    "source_images": [
+      "Dumbbell_Squat/0.jpg",
+      "Dumbbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Leg press",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A machine squat pattern performed seated against a backrest.",
+    "cues": [
+      "Set the seat so your knees bend fully",
+      "Place feet flat and shoulder width",
+      "Push through your whole foot",
+      "Do not let your knees cave inward",
+      "Stop just short of locking out"
+    ],
+    "image_paths": [
+      "leg-press/0.jpg",
+      "leg-press/1.jpg"
+    ],
+    "source_id": "Leg_Press",
+    "source_images": [
+      "Leg_Press/0.jpg",
+      "Leg_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Front barbell squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "upper_back",
+      "wrist",
+      "quads",
+      "glutes"
+    ],
+    "description": "A squat with the barbell held across the front of your shoulders.",
+    "cues": [
+      "Rest the bar on your front shoulders",
+      "Keep your elbows high throughout",
+      "Brace hard before you descend",
+      "Sit straight down, not back",
+      "Keep your torso as upright as you can"
+    ],
+    "image_paths": [
+      "front-barbell-squat/0.jpg",
+      "front-barbell-squat/1.jpg"
+    ],
+    "source_id": "Front_Barbell_Squat",
+    "source_images": [
+      "Front_Barbell_Squat/0.jpg",
+      "Front_Barbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Box squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "rack",
+      "box"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A barbell squat where you sit back to a box on each rep.",
+    "cues": [
+      "Set the box near parallel height",
+      "Sit back onto the box under control",
+      "Pause briefly, do not bounce",
+      "Keep your shins close to vertical",
+      "Drive your hips up to stand"
+    ],
+    "image_paths": [
+      "box-squat/0.jpg",
+      "box-squat/1.jpg"
+    ],
+    "source_id": "Box_Squat",
+    "source_images": [
+      "Box_Squat/0.jpg",
+      "Box_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Hack squat machine",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "intermediate",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A machine squat with your back supported on an angled pad.",
+    "cues": [
+      "Set your shoulders firmly under the pads",
+      "Place feet flat and shoulder width",
+      "Lower until your knees bend fully",
+      "Keep your lower back on the pad",
+      "Press up without locking out hard"
+    ],
+    "image_paths": [
+      "hack-squat-machine/0.jpg",
+      "hack-squat-machine/1.jpg"
+    ],
+    "source_id": "Hack_Squat",
+    "source_images": [
+      "Hack_Squat/0.jpg",
+      "Hack_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Smith machine squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A squat on a fixed vertical bar path for extra stability.",
+    "cues": [
+      "Set the bar across your upper back",
+      "Step your feet slightly forward",
+      "Sit down between your hips",
+      "Keep your core braced throughout",
+      "Press back up through your heels"
+    ],
+    "image_paths": [
+      "smith-machine-squat/0.jpg",
+      "smith-machine-squat/1.jpg"
+    ],
+    "source_id": "Smith_Machine_Squat",
+    "source_images": [
+      "Smith_Machine_Squat/0.jpg",
+      "Smith_Machine_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Sumo dumbbell squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "groin",
+      "quads",
+      "glutes"
+    ],
+    "description": "A wide stance squat holding one dumbbell between your legs.",
+    "cues": [
+      "Take a wide stance, toes turned out",
+      "Hold the dumbbell between your legs",
+      "Sit straight down, chest tall",
+      "Push your knees out over your toes",
+      "Stop if you feel a groin pull"
+    ],
+    "image_paths": [
+      "sumo-dumbbell-squat/0.jpg",
+      "sumo-dumbbell-squat/1.jpg"
+    ],
+    "source_id": "Plie_Dumbbell_Squat",
+    "source_images": [
+      "Plie_Dumbbell_Squat/0.jpg",
+      "Plie_Dumbbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Jump squat",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "lower_back",
+      "quads",
+      "glutes",
+      "calf"
+    ],
+    "description": "An explosive bodyweight squat finished with a jump.",
+    "cues": [
+      "Start in a quarter squat position",
+      "Jump up as high as you can",
+      "Land softly on the balls of your feet",
+      "Let your knees bend to absorb landing",
+      "Reset your stance before the next rep"
+    ],
+    "image_paths": [
+      "jump-squat/0.jpg",
+      "jump-squat/1.jpg"
+    ],
+    "source_id": "Freehand_Jump_Squat",
+    "source_images": [
+      "Freehand_Jump_Squat/0.jpg",
+      "Freehand_Jump_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Pistol squat with kettlebell",
+    "category": "legs",
+    "movement_pattern": "squat",
+    "difficulty": "advanced",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A single leg squat to full depth holding a kettlebell as a counterweight.",
+    "cues": [
+      "Hold the bell in front as a counterweight",
+      "Extend the free leg forward",
+      "Lower slowly on one leg",
+      "Keep the standing heel flat",
+      "Only go as deep as you can control"
+    ],
+    "image_paths": [
+      "pistol-squat-with-kettlebell/0.jpg",
+      "pistol-squat-with-kettlebell/1.jpg"
+    ],
+    "source_id": "Kettlebell_Pistol_Squat",
+    "source_images": [
+      "Kettlebell_Pistol_Squat/0.jpg",
+      "Kettlebell_Pistol_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "upper_back",
+      "hip",
+      "knee",
+      "hamstring",
+      "glutes",
+      "forearm"
+    ],
+    "description": "A hip hinge lifting a barbell from the floor to standing.",
+    "cues": [
+      "Set the bar over your mid foot",
+      "Pull your shoulders back and brace",
+      "Push the floor away to start the lift",
+      "Keep the bar touching your legs",
+      "Stand tall, do not lean back"
+    ],
+    "image_paths": [
+      "barbell-deadlift/0.jpg",
+      "barbell-deadlift/1.jpg"
+    ],
+    "source_id": "Barbell_Deadlift",
+    "source_images": [
+      "Barbell_Deadlift/0.jpg",
+      "Barbell_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Romanian deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "upper_back",
+      "hip",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A hip hinge from standing that loads the hamstrings with a near straight back.",
+    "cues": [
+      "Start standing with the bar at your hips",
+      "Push your hips back, not down",
+      "Keep a soft bend in your knees",
+      "Stop when you feel your hamstrings stretch",
+      "Squeeze your glutes to stand up"
+    ],
+    "image_paths": [
+      "romanian-deadlift/0.jpg",
+      "romanian-deadlift/1.jpg"
+    ],
+    "source_id": "Romanian_Deadlift",
+    "source_images": [
+      "Romanian_Deadlift/0.jpg",
+      "Romanian_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell Romanian deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A hip hinge with dumbbells, a gentler way to learn the pattern.",
+    "cues": [
+      "Hold the dumbbells in front of your thighs",
+      "Push your hips back to lower",
+      "Keep your back flat, chest proud",
+      "Let the weights slide down your legs",
+      "Drive your hips forward to stand"
+    ],
+    "image_paths": [
+      "dumbbell-romanian-deadlift/0.jpg",
+      "dumbbell-romanian-deadlift/1.jpg"
+    ],
+    "source_id": "Stiff-Legged_Dumbbell_Deadlift",
+    "source_images": [
+      "Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+      "Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Sumo deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "knee",
+      "groin",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A deadlift with a wide stance and hands inside your knees.",
+    "cues": [
+      "Take a wide stance, toes turned out",
+      "Grip the bar inside your knees",
+      "Drop your hips and open your knees",
+      "Push the floor apart as you lift",
+      "Finish standing tall with locked hips"
+    ],
+    "image_paths": [
+      "sumo-deadlift/0.jpg",
+      "sumo-deadlift/1.jpg"
+    ],
+    "source_id": "Sumo_Deadlift",
+    "source_images": [
+      "Sumo_Deadlift/0.jpg",
+      "Sumo_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Trap bar deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "trap bar"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "knee",
+      "hamstring",
+      "glutes",
+      "quads",
+      "forearm"
+    ],
+    "description": "A deadlift using a trap bar, which is easier on the lower back.",
+    "cues": [
+      "Stand in the centre of the bar",
+      "Grip the handles at your sides",
+      "Brace your core and flatten your back",
+      "Push the floor away to stand",
+      "Lower under control, do not drop it"
+    ],
+    "image_paths": [
+      "trap-bar-deadlift/0.jpg",
+      "trap-bar-deadlift/1.jpg"
+    ],
+    "source_id": "Trap_Bar_Deadlift",
+    "source_images": [
+      "Trap_Bar_Deadlift/0.jpg",
+      "Trap_Bar_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Glute bridge",
+    "category": "legs",
+    "movement_pattern": "hinge",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "hip",
+      "lower_back",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A floor exercise lifting your hips to work the glutes.",
+    "cues": [
+      "Lie on your back, knees bent",
+      "Press your feet into the floor",
+      "Lift your hips until level with your knees",
+      "Squeeze your glutes at the top",
+      "Lower slowly without arching your back"
+    ],
+    "image_paths": [
+      "glute-bridge/0.jpg",
+      "glute-bridge/1.jpg"
+    ],
+    "source_id": "Butt_Lift_Bridge",
+    "source_images": [
+      "Butt_Lift_Bridge/0.jpg",
+      "Butt_Lift_Bridge/1.jpg"
+    ]
+  },
+  {
+    "name": "Single leg glute bridge",
+    "category": "legs",
+    "movement_pattern": "hinge",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "hip",
+      "lower_back",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A glute bridge driving through one leg at a time.",
+    "cues": [
+      "Lie on your back, one knee bent",
+      "Hold the other knee to your chest",
+      "Press through the planted foot",
+      "Keep your hips level as you lift",
+      "Lower slowly and swap sides"
+    ],
+    "image_paths": [
+      "single-leg-glute-bridge/0.jpg",
+      "single-leg-glute-bridge/1.jpg"
+    ],
+    "source_id": "Single_Leg_Glute_Bridge",
+    "source_images": [
+      "Single_Leg_Glute_Bridge/0.jpg",
+      "Single_Leg_Glute_Bridge/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell hip thrust",
+    "category": "legs",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "hip",
+      "lower_back",
+      "knee",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A heavy glute bridge with your upper back on a bench and a loaded bar on your hips.",
+    "cues": [
+      "Rest your upper back on the bench",
+      "Pad the bar across your hip crease",
+      "Drive your heels down to lift",
+      "Finish with your hips fully extended",
+      "Keep your ribs down, do not arch"
+    ],
+    "image_paths": [
+      "barbell-hip-thrust/0.jpg",
+      "barbell-hip-thrust/1.jpg"
+    ],
+    "source_id": "Barbell_Hip_Thrust",
+    "source_images": [
+      "Barbell_Hip_Thrust/0.jpg",
+      "Barbell_Hip_Thrust/1.jpg"
+    ]
+  },
+  {
+    "name": "Single-arm kettlebell swing",
+    "category": "full_body",
+    "movement_pattern": "hinge",
+    "difficulty": "advanced",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "shoulder",
+      "knee",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A ballistic hip hinge swinging a kettlebell to chest height with one arm.",
+    "cues": [
+      "Hinge your hips back to load the swing",
+      "Snap your hips to drive the bell up",
+      "Let your arm stay relaxed, do not lift",
+      "Keep your back flat the whole time",
+      "Guide the bell back between your legs"
+    ],
+    "image_paths": [
+      "single-arm-kettlebell-swing/0.jpg",
+      "single-arm-kettlebell-swing/1.jpg"
+    ],
+    "source_id": "One-Arm_Kettlebell_Swings",
+    "source_images": [
+      "One-Arm_Kettlebell_Swings/0.jpg",
+      "One-Arm_Kettlebell_Swings/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell good morning",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "upper_back",
+      "hip",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A hinge with the bar on your back, bowing forward from the hips.",
+    "cues": [
+      "Use a light bar to start",
+      "Push your hips back as you bow",
+      "Keep your back flat, never rounded",
+      "Stop level with your hamstring stretch",
+      "Squeeze your glutes to come up"
+    ],
+    "image_paths": [
+      "barbell-good-morning/0.jpg",
+      "barbell-good-morning/1.jpg"
+    ],
+    "source_id": "Good_Morning",
+    "source_images": [
+      "Good_Morning/0.jpg",
+      "Good_Morning/1.jpg"
+    ]
+  },
+  {
+    "name": "Band good morning",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "beginner",
+    "equipment": [
+      "band"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A hip hinge against band tension, a safe way to learn the pattern.",
+    "cues": [
+      "Loop the band under your feet",
+      "Set the band across your upper back",
+      "Push your hips back to bow forward",
+      "Keep a flat back throughout",
+      "Stand up by squeezing your glutes"
+    ],
+    "image_paths": [
+      "band-good-morning/0.jpg",
+      "band-good-morning/1.jpg"
+    ],
+    "source_id": "Band_Good_Morning",
+    "source_images": [
+      "Band_Good_Morning/0.jpg",
+      "Band_Good_Morning/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable pull through",
+    "category": "legs",
+    "movement_pattern": "hinge",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "hip",
+      "lower_back",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A hip hinge pulling a cable through your legs from behind.",
+    "cues": [
+      "Face away from the low pulley",
+      "Hold the rope between your legs",
+      "Push your hips back to load up",
+      "Drive your hips forward to stand",
+      "Squeeze your glutes, do not pull with arms"
+    ],
+    "image_paths": [
+      "cable-pull-through/0.jpg",
+      "cable-pull-through/1.jpg"
+    ],
+    "source_id": "Pull_Through",
+    "source_images": [
+      "Pull_Through/0.jpg",
+      "Pull_Through/1.jpg"
+    ]
+  },
+  {
+    "name": "Back extension",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "bench"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A hinge on a bench that strengthens the lower back and glutes.",
+    "cues": [
+      "Set the pad just below your hips",
+      "Cross your arms over your chest",
+      "Bend forward from the hips only",
+      "Rise until your body is straight",
+      "Do not arch past straight"
+    ],
+    "image_paths": [
+      "back-extension/0.jpg",
+      "back-extension/1.jpg"
+    ],
+    "source_id": "Hyperextensions_Back_Extensions",
+    "source_images": [
+      "Hyperextensions_Back_Extensions/0.jpg",
+      "Hyperextensions_Back_Extensions/1.jpg"
+    ]
+  },
+  {
+    "name": "Single leg kettlebell deadlift",
+    "category": "pull",
+    "movement_pattern": "hinge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "hip",
+      "knee",
+      "ankle",
+      "hamstring",
+      "glutes"
+    ],
+    "description": "A one legged hinge holding a kettlebell, which also trains balance.",
+    "cues": [
+      "Stand on one leg, bell in the other hand",
+      "Push your hips back and reach down",
+      "Let your free leg float behind you",
+      "Keep your hips square to the floor",
+      "Stand up by squeezing the working glute"
+    ],
+    "image_paths": [
+      "single-leg-kettlebell-deadlift/0.jpg",
+      "single-leg-kettlebell-deadlift/1.jpg"
+    ],
+    "source_id": "Kettlebell_One-Legged_Deadlift",
+    "source_images": [
+      "Kettlebell_One-Legged_Deadlift/0.jpg",
+      "Kettlebell_One-Legged_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell bench press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A horizontal press lying on a bench with a barbell.",
+    "cues": [
+      "Set your grip just wider than shoulders",
+      "Pull your shoulder blades back and down",
+      "Lower the bar to mid chest",
+      "Keep your wrists stacked over elbows",
+      "Press up and slightly back"
+    ],
+    "image_paths": [
+      "barbell-bench-press/0.jpg",
+      "barbell-bench-press/1.jpg"
+    ],
+    "source_id": "Barbell_Bench_Press_-_Medium_Grip",
+    "source_images": [
+      "Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+      "Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+    ]
+  },
+  {
+    "name": "Push-up",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core"
+    ],
+    "description": "A horizontal press using your bodyweight from the floor.",
+    "cues": [
+      "Set hands just wider than shoulders",
+      "Squeeze your glutes to lock your body",
+      "Lower until your chest nearly touches",
+      "Keep your elbows at about 45 degrees",
+      "Push the floor away to the top"
+    ],
+    "image_paths": [
+      "push-up/0.jpg",
+      "push-up/1.jpg"
+    ],
+    "source_id": "Pushups",
+    "source_images": [
+      "Pushups/0.jpg",
+      "Pushups/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell bench press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A horizontal press on a bench with a dumbbell in each hand.",
+    "cues": [
+      "Lie back with the dumbbells at your chest",
+      "Keep your shoulder blades pinched back",
+      "Lower until you feel a chest stretch",
+      "Press up without clashing the weights",
+      "Keep your wrists firm and straight"
+    ],
+    "image_paths": [
+      "dumbbell-bench-press/0.jpg",
+      "dumbbell-bench-press/1.jpg"
+    ],
+    "source_id": "Dumbbell_Bench_Press",
+    "source_images": [
+      "Dumbbell_Bench_Press/0.jpg",
+      "Dumbbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Incline dumbbell press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A dumbbell press on an inclined bench, favouring the upper chest.",
+    "cues": [
+      "Set the bench to about 30 degrees",
+      "Start with the weights at your shoulders",
+      "Keep your back flat on the pad",
+      "Press up and slightly together",
+      "Lower slowly to a comfortable stretch"
+    ],
+    "image_paths": [
+      "incline-dumbbell-press/0.jpg",
+      "incline-dumbbell-press/1.jpg"
+    ],
+    "source_id": "Incline_Dumbbell_Press",
+    "source_images": [
+      "Incline_Dumbbell_Press/0.jpg",
+      "Incline_Dumbbell_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell incline bench press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A barbell press on an inclined bench for the upper chest.",
+    "cues": [
+      "Set the bench to about 30 degrees",
+      "Grip just wider than your shoulders",
+      "Lower the bar to your upper chest",
+      "Keep your elbows under the bar",
+      "Press straight up over your collarbone"
+    ],
+    "image_paths": [
+      "barbell-incline-bench-press/0.jpg",
+      "barbell-incline-bench-press/1.jpg"
+    ],
+    "source_id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "source_images": [
+      "Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+      "Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
+    ]
+  },
+  {
+    "name": "Machine chest press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A guided horizontal press on a chest press machine.",
+    "cues": [
+      "Set the seat so handles are at chest height",
+      "Keep your back against the pad",
+      "Press out without locking out hard",
+      "Return slowly to a light stretch",
+      "Breathe out as you press"
+    ],
+    "image_paths": [
+      "machine-chest-press/0.jpg",
+      "machine-chest-press/1.jpg"
+    ],
+    "source_id": "Machine_Bench_Press",
+    "source_images": [
+      "Machine_Bench_Press/0.jpg",
+      "Machine_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable chest press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core"
+    ],
+    "description": "A standing horizontal press against cable resistance.",
+    "cues": [
+      "Set the pulleys at chest height",
+      "Take a short step forward and brace",
+      "Press the handles straight forward",
+      "Keep your ribs down, do not arch",
+      "Return under control to your chest"
+    ],
+    "image_paths": [
+      "cable-chest-press/0.jpg",
+      "cable-chest-press/1.jpg"
+    ],
+    "source_id": "Cable_Chest_Press",
+    "source_images": [
+      "Cable_Chest_Press/0.jpg",
+      "Cable_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Incline push-up",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core"
+    ],
+    "description": "A push-up with your hands raised, making it easier than the floor.",
+    "cues": [
+      "Place your hands on a bench or step",
+      "Walk your feet back to a straight line",
+      "Lower your chest to the bench",
+      "Keep your body in one straight line",
+      "Raise the surface to make it easier"
+    ],
+    "image_paths": [
+      "incline-push-up/0.jpg",
+      "incline-push-up/1.jpg"
+    ],
+    "source_id": "Incline_Push-Up",
+    "source_images": [
+      "Incline_Push-Up/0.jpg",
+      "Incline_Push-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "Close-grip barbell bench press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "triceps"
+    ],
+    "description": "A bench press with a narrow grip that loads the triceps harder.",
+    "cues": [
+      "Grip the bar shoulder width apart",
+      "Tuck your elbows close to your sides",
+      "Lower the bar to your lower chest",
+      "Keep your wrists stacked over elbows",
+      "Stop if your wrists feel pinched"
+    ],
+    "image_paths": [
+      "close-grip-barbell-bench-press/0.jpg",
+      "close-grip-barbell-bench-press/1.jpg"
+    ],
+    "source_id": "Close-Grip_Barbell_Bench_Press",
+    "source_images": [
+      "Close-Grip_Barbell_Bench_Press/0.jpg",
+      "Close-Grip_Barbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell floor press",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "triceps"
+    ],
+    "description": "A press from the floor, which limits range and spares the shoulders.",
+    "cues": [
+      "Lie on the floor with knees bent",
+      "Start with the weights over your chest",
+      "Lower until your elbows touch the floor",
+      "Pause briefly on the floor",
+      "Press back up over your chest"
+    ],
+    "image_paths": [
+      "dumbbell-floor-press/0.jpg",
+      "dumbbell-floor-press/1.jpg"
+    ],
+    "source_id": "Dumbbell_Floor_Press",
+    "source_images": [
+      "Dumbbell_Floor_Press/0.jpg",
+      "Dumbbell_Floor_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Feet elevated push-up",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight",
+      "bench"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core"
+    ],
+    "description": "A push-up with your feet raised, shifting more load to the shoulders.",
+    "cues": [
+      "Put your feet up on a bench or step",
+      "Set hands just wider than shoulders",
+      "Keep your body in one straight line",
+      "Lower your chest towards the floor",
+      "Do not let your hips sag"
+    ],
+    "image_paths": [
+      "feet-elevated-push-up/0.jpg",
+      "feet-elevated-push-up/1.jpg"
+    ],
+    "source_id": "Push-Ups_With_Feet_Elevated",
+    "source_images": [
+      "Push-Ups_With_Feet_Elevated/0.jpg",
+      "Push-Ups_With_Feet_Elevated/1.jpg"
+    ]
+  },
+  {
+    "name": "Plyometric push-up",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core"
+    ],
+    "description": "An explosive push-up where your hands leave the floor.",
+    "cues": [
+      "Start in a solid push-up position",
+      "Lower under control to your chest",
+      "Push hard so your hands leave the floor",
+      "Land with soft elbows to absorb it",
+      "Reset fully before the next rep"
+    ],
+    "image_paths": [
+      "plyometric-push-up/0.jpg",
+      "plyometric-push-up/1.jpg"
+    ],
+    "source_id": "Plyo_Push-up",
+    "source_images": [
+      "Plyo_Push-up/0.jpg",
+      "Plyo_Push-up/1.jpg"
+    ]
+  },
+  {
+    "name": "Single-arm push-up",
+    "category": "push",
+    "movement_pattern": "push_horizontal",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "chest",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core",
+      "obliques"
+    ],
+    "description": "A push-up on one arm, demanding high core and shoulder strength.",
+    "cues": [
+      "Take a wide stance for balance",
+      "Place one hand under your chest",
+      "Resist your hips twisting open",
+      "Lower slowly on the working arm",
+      "Build up with incline versions first"
+    ],
+    "image_paths": [
+      "single-arm-push-up/0.jpg",
+      "single-arm-push-up/1.jpg"
+    ],
+    "source_id": "Single-Arm_Push-Up",
+    "source_images": [
+      "Single-Arm_Push-Up/0.jpg",
+      "Single-Arm_Push-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "Overhead press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back",
+      "upper_back",
+      "trapezius"
+    ],
+    "description": "A standing vertical press driving a barbell overhead.",
+    "cues": [
+      "Grip the bar just outside your shoulders",
+      "Brace your core and squeeze your glutes",
+      "Press the bar straight over your head",
+      "Move your head back out of the way",
+      "Finish with the bar over your ears"
+    ],
+    "image_paths": [
+      "overhead-press/0.jpg",
+      "overhead-press/1.jpg"
+    ],
+    "source_id": "Standing_Military_Press",
+    "source_images": [
+      "Standing_Military_Press/0.jpg",
+      "Standing_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell shoulder press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back"
+    ],
+    "description": "A standing vertical press with a dumbbell in each hand.",
+    "cues": [
+      "Start with the weights at your shoulders",
+      "Brace your core before you press",
+      "Press up until your arms are straight",
+      "Keep your ribs down, do not lean back",
+      "Lower slowly back to your shoulders"
+    ],
+    "image_paths": [
+      "dumbbell-shoulder-press/0.jpg",
+      "dumbbell-shoulder-press/1.jpg"
+    ],
+    "source_id": "Dumbbell_Shoulder_Press",
+    "source_images": [
+      "Dumbbell_Shoulder_Press/0.jpg",
+      "Dumbbell_Shoulder_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Seated dumbbell press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "upper_back"
+    ],
+    "description": "A vertical dumbbell press seated with back support.",
+    "cues": [
+      "Sit tall with your back on the pad",
+      "Start with the weights at your shoulders",
+      "Press straight up over your head",
+      "Keep your wrists stacked over elbows",
+      "Lower under control to ear height"
+    ],
+    "image_paths": [
+      "seated-dumbbell-press/0.jpg",
+      "seated-dumbbell-press/1.jpg"
+    ],
+    "source_id": "Seated_Dumbbell_Press",
+    "source_images": [
+      "Seated_Dumbbell_Press/0.jpg",
+      "Seated_Dumbbell_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Machine shoulder press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A guided vertical press on a shoulder press machine.",
+    "cues": [
+      "Set the seat so handles are at shoulders",
+      "Keep your back flat against the pad",
+      "Press up without locking out hard",
+      "Lower slowly to shoulder height",
+      "Stop if your shoulder pinches"
+    ],
+    "image_paths": [
+      "machine-shoulder-press/0.jpg",
+      "machine-shoulder-press/1.jpg"
+    ],
+    "source_id": "Machine_Shoulder_Military_Press",
+    "source_images": [
+      "Machine_Shoulder_Military_Press/0.jpg",
+      "Machine_Shoulder_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Arnold press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A dumbbell press that rotates the palms as you push overhead.",
+    "cues": [
+      "Start with palms facing you at your chest",
+      "Rotate your palms out as you press",
+      "Finish with arms straight overhead",
+      "Reverse the rotation on the way down",
+      "Use a light weight to learn the path"
+    ],
+    "image_paths": [
+      "arnold-press/0.jpg",
+      "arnold-press/1.jpg"
+    ],
+    "source_id": "Arnold_Dumbbell_Press",
+    "source_images": [
+      "Arnold_Dumbbell_Press/0.jpg",
+      "Arnold_Dumbbell_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable shoulder press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back"
+    ],
+    "description": "A vertical press against cable resistance from a low pulley.",
+    "cues": [
+      "Set the pulleys at shoulder height",
+      "Stand tall and brace your core",
+      "Press the handles overhead",
+      "Keep your ribs down throughout",
+      "Lower slowly to shoulder height"
+    ],
+    "image_paths": [
+      "cable-shoulder-press/0.jpg",
+      "cable-shoulder-press/1.jpg"
+    ],
+    "source_id": "Cable_Shoulder_Press",
+    "source_images": [
+      "Cable_Shoulder_Press/0.jpg",
+      "Cable_Shoulder_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Band shoulder press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "band"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "description": "A vertical press against band tension, easy on the joints.",
+    "cues": [
+      "Stand on the band with both feet",
+      "Hold the handles at your shoulders",
+      "Press straight up overhead",
+      "Keep your core braced, no leaning",
+      "Lower slowly against the tension"
+    ],
+    "image_paths": [
+      "band-shoulder-press/0.jpg",
+      "band-shoulder-press/1.jpg"
+    ],
+    "source_id": "Shoulder_Press_-_With_Bands",
+    "source_images": [
+      "Shoulder_Press_-_With_Bands/0.jpg",
+      "Shoulder_Press_-_With_Bands/1.jpg"
+    ]
+  },
+  {
+    "name": "Parallel bar dip",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight",
+      "parallel bars"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "chest",
+      "triceps"
+    ],
+    "description": "A vertical press lowering and raising your body between parallel bars.",
+    "cues": [
+      "Start at the top with arms straight",
+      "Lean slightly forward and lower",
+      "Stop when your upper arms are parallel",
+      "Keep your shoulders away from your ears",
+      "Press back up to straight arms"
+    ],
+    "image_paths": [
+      "parallel-bar-dip/0.jpg",
+      "parallel-bar-dip/1.jpg"
+    ],
+    "source_id": "Parallel_Bar_Dip",
+    "source_images": [
+      "Parallel_Bar_Dip/0.jpg",
+      "Parallel_Bar_Dip/1.jpg"
+    ]
+  },
+  {
+    "name": "Bench dip",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight",
+      "bench"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "triceps"
+    ],
+    "description": "A dip with your hands on a bench and feet on the floor.",
+    "cues": [
+      "Place your hands on the bench edge",
+      "Walk your feet out in front of you",
+      "Lower until your elbows bend to 90",
+      "Keep your back close to the bench",
+      "Press up through your palms"
+    ],
+    "image_paths": [
+      "bench-dip/0.jpg",
+      "bench-dip/1.jpg"
+    ],
+    "source_id": "Bench_Dips",
+    "source_images": [
+      "Bench_Dips/0.jpg",
+      "Bench_Dips/1.jpg"
+    ]
+  },
+  {
+    "name": "Handstand push-up",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "neck",
+      "upper_back",
+      "abs_core"
+    ],
+    "description": "A vertical press performed upside down against a wall.",
+    "cues": [
+      "Kick up to a handstand on a wall",
+      "Keep your core tight and legs together",
+      "Lower until your head nearly touches",
+      "Press back up to straight arms",
+      "Build up with pike push-ups first"
+    ],
+    "image_paths": [
+      "handstand-push-up/0.jpg",
+      "handstand-push-up/1.jpg"
+    ],
+    "source_id": "Handstand_Push-Ups",
+    "source_images": [
+      "Handstand_Push-Ups/0.jpg",
+      "Handstand_Push-Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "Kettlebell military press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back"
+    ],
+    "description": "A strict vertical press with a kettlebell in each hand.",
+    "cues": [
+      "Clean the bells to your shoulders",
+      "Keep your wrists straight, not bent back",
+      "Brace your core and press overhead",
+      "Do not lean back to finish the rep",
+      "Lower the bells slowly to your chest"
+    ],
+    "image_paths": [
+      "kettlebell-military-press/0.jpg",
+      "kettlebell-military-press/1.jpg"
+    ],
+    "source_id": "Two-Arm_Kettlebell_Military_Press",
+    "source_images": [
+      "Two-Arm_Kettlebell_Military_Press/0.jpg",
+      "Two-Arm_Kettlebell_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Single-arm kettlebell push press",
+    "category": "push",
+    "movement_pattern": "push_vertical",
+    "difficulty": "advanced",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back",
+      "hip",
+      "knee"
+    ],
+    "description": "A one arm overhead press using a small leg drive to start the lift.",
+    "cues": [
+      "Hold the bell at your shoulder",
+      "Dip your knees slightly to load up",
+      "Drive with your legs and press up",
+      "Lock the arm out overhead",
+      "Lower to your shoulder under control"
+    ],
+    "image_paths": [
+      "single-arm-kettlebell-push-press/0.jpg",
+      "single-arm-kettlebell-push-press/1.jpg"
+    ],
+    "source_id": "One-Arm_Kettlebell_Push_Press",
+    "source_images": [
+      "One-Arm_Kettlebell_Push_Press/0.jpg",
+      "One-Arm_Kettlebell_Push_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "lower_back",
+      "biceps"
+    ],
+    "description": "A one arm horizontal pull with your free hand braced on a bench.",
+    "cues": [
+      "Brace one hand and knee on the bench",
+      "Keep your back flat and hips square",
+      "Pull the dumbbell to your hip",
+      "Lead with your elbow, not your hand",
+      "Lower it all the way down"
+    ],
+    "image_paths": [
+      "dumbbell-row/0.jpg",
+      "dumbbell-row/1.jpg"
+    ],
+    "source_id": "One-Arm_Dumbbell_Row",
+    "source_images": [
+      "One-Arm_Dumbbell_Row/0.jpg",
+      "One-Arm_Dumbbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Bent over barbell row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "lower_back",
+      "shoulder",
+      "elbow",
+      "hip",
+      "biceps"
+    ],
+    "description": "A horizontal pull hinged over at the hips with a barbell.",
+    "cues": [
+      "Hinge forward to about 45 degrees",
+      "Keep your back flat, never rounded",
+      "Pull the bar to your belly button",
+      "Squeeze your shoulder blades together",
+      "Lower under control, do not swing"
+    ],
+    "image_paths": [
+      "bent-over-barbell-row/0.jpg",
+      "bent-over-barbell-row/1.jpg"
+    ],
+    "source_id": "Bent_Over_Barbell_Row",
+    "source_images": [
+      "Bent_Over_Barbell_Row/0.jpg",
+      "Bent_Over_Barbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Seated cable row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "lower_back",
+      "biceps"
+    ],
+    "description": "A seated horizontal pull against a cable stack.",
+    "cues": [
+      "Sit tall with a slight knee bend",
+      "Keep your chest up and back straight",
+      "Pull the handle to your belly",
+      "Squeeze your shoulder blades together",
+      "Do not rock backwards to pull"
+    ],
+    "image_paths": [
+      "seated-cable-row/0.jpg",
+      "seated-cable-row/1.jpg"
+    ],
+    "source_id": "Seated_Cable_Rows",
+    "source_images": [
+      "Seated_Cable_Rows/0.jpg",
+      "Seated_Cable_Rows/1.jpg"
+    ]
+  },
+  {
+    "name": "Inverted row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "bar"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "abs_core",
+      "biceps"
+    ],
+    "description": "A bodyweight horizontal pull hanging under a fixed bar.",
+    "cues": [
+      "Set the bar at about hip height",
+      "Hang underneath with a straight body",
+      "Pull your chest to the bar",
+      "Squeeze your glutes to stay rigid",
+      "Raise the bar to make it easier"
+    ],
+    "image_paths": [
+      "inverted-row/0.jpg",
+      "inverted-row/1.jpg"
+    ],
+    "source_id": "Inverted_Row",
+    "source_images": [
+      "Inverted_Row/0.jpg",
+      "Inverted_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Machine high row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "biceps"
+    ],
+    "description": "A guided horizontal pull on a chest supported row machine.",
+    "cues": [
+      "Set your chest against the pad",
+      "Grip the handles with a full grip",
+      "Pull your elbows back past your ribs",
+      "Squeeze your shoulder blades together",
+      "Return slowly to a full stretch"
+    ],
+    "image_paths": [
+      "machine-high-row/0.jpg",
+      "machine-high-row/1.jpg"
+    ],
+    "source_id": "Leverage_High_Row",
+    "source_images": [
+      "Leverage_High_Row/0.jpg",
+      "Leverage_High_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Chest supported dumbbell row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "biceps"
+    ],
+    "description": "A dumbbell row lying face down on an incline bench, sparing the lower back.",
+    "cues": [
+      "Lie face down on an incline bench",
+      "Let the dumbbells hang straight down",
+      "Pull your elbows up past your ribs",
+      "Squeeze your shoulder blades together",
+      "Lower slowly to a full stretch"
+    ],
+    "image_paths": [
+      "chest-supported-dumbbell-row/0.jpg",
+      "chest-supported-dumbbell-row/1.jpg"
+    ],
+    "source_id": "Dumbbell_Incline_Row",
+    "source_images": [
+      "Dumbbell_Incline_Row/0.jpg",
+      "Dumbbell_Incline_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "T-bar row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "lower_back",
+      "shoulder",
+      "elbow",
+      "biceps"
+    ],
+    "description": "A heavy horizontal pull with one end of a barbell anchored.",
+    "cues": [
+      "Straddle the bar and hinge forward",
+      "Keep your back flat and chest up",
+      "Pull the handle to your lower chest",
+      "Squeeze your shoulder blades together",
+      "Lower under control, no bouncing"
+    ],
+    "image_paths": [
+      "t-bar-row/0.jpg",
+      "t-bar-row/1.jpg"
+    ],
+    "source_id": "T-Bar_Row_with_Handle",
+    "source_images": [
+      "T-Bar_Row_with_Handle/0.jpg",
+      "T-Bar_Row_with_Handle/1.jpg"
+    ]
+  },
+  {
+    "name": "Face pull",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "upper_back",
+      "trapezius"
+    ],
+    "description": "A high cable pull to the face that strengthens the rear shoulders.",
+    "cues": [
+      "Set the pulley at head height",
+      "Hold the rope with thumbs back",
+      "Pull the rope towards your forehead",
+      "Spread your hands apart at the end",
+      "Use a light weight and go slow"
+    ],
+    "image_paths": [
+      "face-pull/0.jpg",
+      "face-pull/1.jpg"
+    ],
+    "source_id": "Face_Pull",
+    "source_images": [
+      "Face_Pull/0.jpg",
+      "Face_Pull/1.jpg"
+    ]
+  },
+  {
+    "name": "Band pull apart",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "band"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "upper_back",
+      "trapezius",
+      "elbow"
+    ],
+    "description": "A band exercise that pulls your shoulders back and builds posture.",
+    "cues": [
+      "Hold the band at shoulder height",
+      "Keep your arms almost straight",
+      "Pull the band apart to your chest",
+      "Squeeze your shoulder blades together",
+      "Return slowly against the tension"
+    ],
+    "image_paths": [
+      "band-pull-apart/0.jpg",
+      "band-pull-apart/1.jpg"
+    ],
+    "source_id": "Band_Pull_Apart",
+    "source_images": [
+      "Band_Pull_Apart/0.jpg",
+      "Band_Pull_Apart/1.jpg"
+    ]
+  },
+  {
+    "name": "Suspended row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "beginner",
+    "equipment": [
+      "suspension trainer"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "abs_core",
+      "biceps"
+    ],
+    "description": "A bodyweight horizontal pull using suspension straps.",
+    "cues": [
+      "Grip the handles and lean back",
+      "Keep your body in one straight line",
+      "Pull your chest towards your hands",
+      "Squeeze your shoulder blades together",
+      "Walk your feet back to make it harder"
+    ],
+    "image_paths": [
+      "suspended-row/0.jpg",
+      "suspended-row/1.jpg"
+    ],
+    "source_id": "Suspended_Row",
+    "source_images": [
+      "Suspended_Row/0.jpg",
+      "Suspended_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Two-arm kettlebell row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "lower_back",
+      "shoulder",
+      "elbow",
+      "biceps"
+    ],
+    "description": "A hinged over horizontal pull with a kettlebell in each hand.",
+    "cues": [
+      "Hinge forward with a flat back",
+      "Let the bells hang below your chest",
+      "Pull both bells to your ribs",
+      "Keep your neck in line with your spine",
+      "Lower them slowly to a stretch"
+    ],
+    "image_paths": [
+      "two-arm-kettlebell-row/0.jpg",
+      "two-arm-kettlebell-row/1.jpg"
+    ],
+    "source_id": "Two-Arm_Kettlebell_Row",
+    "source_images": [
+      "Two-Arm_Kettlebell_Row/0.jpg",
+      "Two-Arm_Kettlebell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Bent over two-dumbbell row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "lower_back",
+      "shoulder",
+      "elbow",
+      "biceps"
+    ],
+    "description": "A horizontal pull hinged over with a dumbbell in each hand.",
+    "cues": [
+      "Hinge forward to about 45 degrees",
+      "Keep your back flat and core braced",
+      "Pull both dumbbells to your hips",
+      "Lead with your elbows",
+      "Lower them fully between reps"
+    ],
+    "image_paths": [
+      "bent-over-two-dumbbell-row/0.jpg",
+      "bent-over-two-dumbbell-row/1.jpg"
+    ],
+    "source_id": "Bent_Over_Two-Dumbbell_Row",
+    "source_images": [
+      "Bent_Over_Two-Dumbbell_Row/0.jpg",
+      "Bent_Over_Two-Dumbbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Renegade row",
+    "category": "pull",
+    "movement_pattern": "pull_horizontal",
+    "difficulty": "advanced",
+    "equipment": [
+      "kettlebell"
+    ],
+    "loaded_areas": [
+      "upper_back",
+      "lats",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "abs_core",
+      "obliques"
+    ],
+    "description": "A plank on kettlebells while rowing one bell at a time.",
+    "cues": [
+      "Start in a plank gripping two bells",
+      "Take a wide stance for balance",
+      "Row one bell to your ribs",
+      "Do not let your hips twist",
+      "Swap sides each rep"
+    ],
+    "image_paths": [
+      "renegade-row/0.jpg",
+      "renegade-row/1.jpg"
+    ],
+    "source_id": "Alternating_Renegade_Row",
+    "source_images": [
+      "Alternating_Renegade_Row/0.jpg",
+      "Alternating_Renegade_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "Pull-up",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight",
+      "bar"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "upper_back",
+      "lats",
+      "biceps"
+    ],
+    "description": "A vertical pull hanging from a bar with palms facing away.",
+    "cues": [
+      "Grip the bar just wider than shoulders",
+      "Start from a full hang",
+      "Pull your chest towards the bar",
+      "Keep your ribs down, avoid swinging",
+      "Lower all the way under control"
+    ],
+    "image_paths": [
+      "pull-up/0.jpg",
+      "pull-up/1.jpg"
+    ],
+    "source_id": "Pullups",
+    "source_images": [
+      "Pullups/0.jpg",
+      "Pullups/1.jpg"
+    ]
+  },
+  {
+    "name": "Chin-up",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight",
+      "bar"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A vertical pull with palms facing you, which uses more biceps.",
+    "cues": [
+      "Grip the bar with palms facing you",
+      "Start from a full hang",
+      "Pull until your chin clears the bar",
+      "Keep your elbows close to your body",
+      "Lower slowly to a full hang"
+    ],
+    "image_paths": [
+      "chin-up/0.jpg",
+      "chin-up/1.jpg"
+    ],
+    "source_id": "Chin-Up",
+    "source_images": [
+      "Chin-Up/0.jpg",
+      "Chin-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "Lat pulldown",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A seated vertical pull on a cable machine.",
+    "cues": [
+      "Set the thigh pad so you stay seated",
+      "Grip the bar wider than your shoulders",
+      "Pull the bar to your upper chest",
+      "Keep your chest up, lean back slightly",
+      "Let the bar rise slowly to a stretch"
+    ],
+    "image_paths": [
+      "lat-pulldown/0.jpg",
+      "lat-pulldown/1.jpg"
+    ],
+    "source_id": "Wide-Grip_Lat_Pulldown",
+    "source_images": [
+      "Wide-Grip_Lat_Pulldown/0.jpg",
+      "Wide-Grip_Lat_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "Close-grip lat pulldown",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A lat pulldown with a narrow grip and a longer range.",
+    "cues": [
+      "Grip the bar about shoulder width",
+      "Sit tall with your chest lifted",
+      "Pull the bar to your collarbone",
+      "Drive your elbows down and back",
+      "Return slowly to a full stretch"
+    ],
+    "image_paths": [
+      "close-grip-lat-pulldown/0.jpg",
+      "close-grip-lat-pulldown/1.jpg"
+    ],
+    "source_id": "Close-Grip_Front_Lat_Pulldown",
+    "source_images": [
+      "Close-Grip_Front_Lat_Pulldown/0.jpg",
+      "Close-Grip_Front_Lat_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "Band assisted pull-up",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "band",
+      "bar"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A pull-up with a band under your foot or knee to take off weight.",
+    "cues": [
+      "Loop the band over the bar",
+      "Put one knee or foot in the band",
+      "Start from a full hang",
+      "Pull your chest towards the bar",
+      "Use a lighter band as you progress"
+    ],
+    "image_paths": [
+      "band-assisted-pull-up/0.jpg",
+      "band-assisted-pull-up/1.jpg"
+    ],
+    "source_id": "Band_Assisted_Pull-Up",
+    "source_images": [
+      "Band_Assisted_Pull-Up/0.jpg",
+      "Band_Assisted_Pull-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "Underhand cable pulldown",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A pulldown with palms facing you, favouring the lower lats.",
+    "cues": [
+      "Grip the bar with palms facing you",
+      "Sit tall and keep your chest up",
+      "Pull the bar to your upper chest",
+      "Keep your elbows close to your ribs",
+      "Return slowly to a full stretch"
+    ],
+    "image_paths": [
+      "underhand-cable-pulldown/0.jpg",
+      "underhand-cable-pulldown/1.jpg"
+    ],
+    "source_id": "Underhand_Cable_Pulldowns",
+    "source_images": [
+      "Underhand_Cable_Pulldowns/0.jpg",
+      "Underhand_Cable_Pulldowns/1.jpg"
+    ]
+  },
+  {
+    "name": "V-bar pulldown",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A pulldown with a neutral grip V handle.",
+    "cues": [
+      "Attach the V bar to the high pulley",
+      "Sit tall with your chest lifted",
+      "Pull the handle to your upper chest",
+      "Drive your elbows straight down",
+      "Control the bar back overhead"
+    ],
+    "image_paths": [
+      "v-bar-pulldown/0.jpg",
+      "v-bar-pulldown/1.jpg"
+    ],
+    "source_id": "V-Bar_Pulldown",
+    "source_images": [
+      "V-Bar_Pulldown/0.jpg",
+      "V-Bar_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "Scapular pull-up",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "bar"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "upper_back",
+      "trapezius",
+      "elbow"
+    ],
+    "description": "A small range hang that teaches you to set your shoulder blades.",
+    "cues": [
+      "Hang from the bar with straight arms",
+      "Keep your elbows locked out",
+      "Pull your shoulder blades down",
+      "Hold for a second at the top",
+      "Relax back into a full hang"
+    ],
+    "image_paths": [
+      "scapular-pull-up/0.jpg",
+      "scapular-pull-up/1.jpg"
+    ],
+    "source_id": "Scapular_Pull-Up",
+    "source_images": [
+      "Scapular_Pull-Up/0.jpg",
+      "Scapular_Pull-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "Weighted pull-up",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight",
+      "bar",
+      "weight belt"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "description": "A pull-up with extra weight added by belt or vest.",
+    "cues": [
+      "Add weight only once you can do ten",
+      "Start from a full hang",
+      "Pull your chest towards the bar",
+      "Avoid kicking or swinging",
+      "Lower slowly to a full hang"
+    ],
+    "image_paths": [
+      "weighted-pull-up/0.jpg",
+      "weighted-pull-up/1.jpg"
+    ],
+    "source_id": "Weighted_Pull_Ups",
+    "source_images": [
+      "Weighted_Pull_Ups/0.jpg",
+      "Weighted_Pull_Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "Single-arm lat pulldown",
+    "category": "pull",
+    "movement_pattern": "pull_vertical",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "lats",
+      "upper_back",
+      "obliques",
+      "biceps"
+    ],
+    "description": "A one arm pulldown that evens out side to side differences.",
+    "cues": [
+      "Attach a single handle up high",
+      "Kneel or sit facing the stack",
+      "Pull the handle down to your ribs",
+      "Keep your torso still, do not lean",
+      "Return slowly to a full stretch"
+    ],
+    "image_paths": [
+      "single-arm-lat-pulldown/0.jpg",
+      "single-arm-lat-pulldown/1.jpg"
+    ],
+    "source_id": "One_Arm_Lat_Pulldown",
+    "source_images": [
+      "One_Arm_Lat_Pulldown/0.jpg",
+      "One_Arm_Lat_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "Walking lunge",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A lunge walking forward step by step using bodyweight only.",
+    "cues": [
+      "Step forward into a long stride",
+      "Drop your back knee towards the floor",
+      "Keep your front shin fairly upright",
+      "Push through your front foot to stand",
+      "Step straight into the next lunge"
+    ],
+    "image_paths": [
+      "walking-lunge/0.jpg",
+      "walking-lunge/1.jpg"
+    ],
+    "source_id": "Bodyweight_Walking_Lunge",
+    "source_images": [
+      "Bodyweight_Walking_Lunge/0.jpg",
+      "Bodyweight_Walking_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell lunge",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A forward lunge holding a dumbbell in each hand.",
+    "cues": [
+      "Hold the dumbbells at your sides",
+      "Step forward into a long stride",
+      "Lower your back knee towards the floor",
+      "Keep your chest upright",
+      "Push back up through your front foot"
+    ],
+    "image_paths": [
+      "dumbbell-lunge/0.jpg",
+      "dumbbell-lunge/1.jpg"
+    ],
+    "source_id": "Dumbbell_Lunges",
+    "source_images": [
+      "Dumbbell_Lunges/0.jpg",
+      "Dumbbell_Lunges/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell reverse lunge",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes",
+      "hamstring"
+    ],
+    "description": "A lunge stepping backwards, which is kinder to the front knee.",
+    "cues": [
+      "Hold the dumbbells at your sides",
+      "Step back into a long stride",
+      "Lower your back knee towards the floor",
+      "Keep most weight on the front leg",
+      "Push back to standing, chest tall"
+    ],
+    "image_paths": [
+      "dumbbell-reverse-lunge/0.jpg",
+      "dumbbell-reverse-lunge/1.jpg"
+    ],
+    "source_id": "Dumbbell_Rear_Lunge",
+    "source_images": [
+      "Dumbbell_Rear_Lunge/0.jpg",
+      "Dumbbell_Rear_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell lunge",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A lunge with a barbell across your upper back.",
+    "cues": [
+      "Rest the bar on your upper back",
+      "Brace your core before you step",
+      "Step forward into a long stride",
+      "Keep your torso upright throughout",
+      "Push through your front foot to stand"
+    ],
+    "image_paths": [
+      "barbell-lunge/0.jpg",
+      "barbell-lunge/1.jpg"
+    ],
+    "source_id": "Barbell_Lunge",
+    "source_images": [
+      "Barbell_Lunge/0.jpg",
+      "Barbell_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell split squat",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A lunge held in one spot, with feet staggered.",
+    "cues": [
+      "Set your feet in a long stagger",
+      "Hold the dumbbells at your sides",
+      "Drop your back knee straight down",
+      "Keep your front heel flat",
+      "Push up through your front foot"
+    ],
+    "image_paths": [
+      "dumbbell-split-squat/0.jpg",
+      "dumbbell-split-squat/1.jpg"
+    ],
+    "source_id": "Split_Squat_with_Dumbbells",
+    "source_images": [
+      "Split_Squat_with_Dumbbells/0.jpg",
+      "Split_Squat_with_Dumbbells/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell step up",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell",
+      "box"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes"
+    ],
+    "description": "Stepping up onto a box holding dumbbells.",
+    "cues": [
+      "Use a box about knee height",
+      "Place your whole foot on the box",
+      "Drive up through the top leg",
+      "Do not push off the bottom foot",
+      "Step down slowly, do not jump"
+    ],
+    "image_paths": [
+      "dumbbell-step-up/0.jpg",
+      "dumbbell-step-up/1.jpg"
+    ],
+    "source_id": "Dumbbell_Step_Ups",
+    "source_images": [
+      "Dumbbell_Step_Ups/0.jpg",
+      "Dumbbell_Step_Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "Step-up with knee raise",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight",
+      "box"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes",
+      "abs_core"
+    ],
+    "description": "A bodyweight step up finished by driving the free knee up.",
+    "cues": [
+      "Use a box about knee height",
+      "Step up with your whole foot",
+      "Drive the free knee up high",
+      "Keep your chest tall and steady",
+      "Step down under control"
+    ],
+    "image_paths": [
+      "step-up-with-knee-raise/0.jpg",
+      "step-up-with-knee-raise/1.jpg"
+    ],
+    "source_id": "Step-up_with_Knee_Raise",
+    "source_images": [
+      "Step-up_with_Knee_Raise/0.jpg",
+      "Step-up_with_Knee_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell step up",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell",
+      "box"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "lower_back",
+      "quads",
+      "glutes"
+    ],
+    "description": "A step up onto a box with a barbell on your back.",
+    "cues": [
+      "Rest the bar on your upper back",
+      "Use a box about knee height",
+      "Place your whole foot on the box",
+      "Drive up through the top leg only",
+      "Step down slowly and reset"
+    ],
+    "image_paths": [
+      "barbell-step-up/0.jpg",
+      "barbell-step-up/1.jpg"
+    ],
+    "source_id": "Barbell_Step_Ups",
+    "source_images": [
+      "Barbell_Step_Ups/0.jpg",
+      "Barbell_Step_Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "Suspended split squat",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "intermediate",
+    "equipment": [
+      "suspension trainer"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes"
+    ],
+    "description": "A split squat with your back foot in a suspension strap.",
+    "cues": [
+      "Put your back foot in the strap",
+      "Hop the front foot forward to stagger",
+      "Drop your back knee straight down",
+      "Keep your front heel flat",
+      "Push up through the front foot"
+    ],
+    "image_paths": [
+      "suspended-split-squat/0.jpg",
+      "suspended-split-squat/1.jpg"
+    ],
+    "source_id": "Suspended_Split_Squat",
+    "source_images": [
+      "Suspended_Split_Squat/0.jpg",
+      "Suspended_Split_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Smith machine split squat",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads",
+      "glutes"
+    ],
+    "description": "A split squat on a fixed bar path for extra balance support.",
+    "cues": [
+      "Set the bar across your upper back",
+      "Stagger your feet front and back",
+      "Drop your back knee straight down",
+      "Keep your front heel flat",
+      "Press back up through the front leg"
+    ],
+    "image_paths": [
+      "smith-machine-split-squat/0.jpg",
+      "smith-machine-split-squat/1.jpg"
+    ],
+    "source_id": "Smith_Single-Leg_Split_Squat",
+    "source_images": [
+      "Smith_Single-Leg_Split_Squat/0.jpg",
+      "Smith_Single-Leg_Split_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "Split jump",
+    "category": "legs",
+    "movement_pattern": "lunge",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "quads",
+      "glutes",
+      "calf"
+    ],
+    "description": "An explosive lunge where you jump and swap legs in the air.",
+    "cues": [
+      "Start in a lunge position",
+      "Jump up and swap your legs",
+      "Land softly in the opposite lunge",
+      "Let your knees bend to absorb it",
+      "Stop when your landings get sloppy"
+    ],
+    "image_paths": [
+      "split-jump/0.jpg",
+      "split-jump/1.jpg"
+    ],
+    "source_id": "Split_Jump",
+    "source_images": [
+      "Split_Jump/0.jpg",
+      "Split_Jump/1.jpg"
+    ]
+  },
+  {
+    "name": "Farmer's walk",
+    "category": "full_body",
+    "movement_pattern": "carry",
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "forearm",
+      "hand",
+      "trapezius",
+      "upper_back",
+      "lower_back",
+      "abs_core",
+      "hip",
+      "knee"
+    ],
+    "description": "Walking a set distance carrying a heavy weight in each hand.",
+    "cues": [
+      "Pick the weights up with a flat back",
+      "Stand tall with shoulders pulled back",
+      "Brace your core and walk steadily",
+      "Keep the weights from swinging",
+      "Set them down with a flat back"
+    ],
+    "image_paths": [
+      "farmers-walk/0.jpg",
+      "farmers-walk/1.jpg"
+    ],
+    "source_id": "Farmers_Walk",
+    "source_images": [
+      "Farmers_Walk/0.jpg",
+      "Farmers_Walk/1.jpg"
+    ]
+  },
+  {
+    "name": "Rickshaw carry",
+    "category": "full_body",
+    "movement_pattern": "carry",
+    "difficulty": "advanced",
+    "equipment": [
+      "frame"
+    ],
+    "loaded_areas": [
+      "forearm",
+      "hand",
+      "trapezius",
+      "upper_back",
+      "lower_back",
+      "abs_core",
+      "hip",
+      "knee"
+    ],
+    "description": "Walking with a loaded frame held at your sides.",
+    "cues": [
+      "Stand in the middle of the frame",
+      "Grip the handles and brace hard",
+      "Stand up with a flat back",
+      "Take short quick steps",
+      "Lower it under control to finish"
+    ],
+    "image_paths": [
+      "rickshaw-carry/0.jpg",
+      "rickshaw-carry/1.jpg"
+    ],
+    "source_id": "Rickshaw_Carry",
+    "source_images": [
+      "Rickshaw_Carry/0.jpg",
+      "Rickshaw_Carry/1.jpg"
+    ]
+  },
+  {
+    "name": "Overhead sled walk",
+    "category": "full_body",
+    "movement_pattern": "carry",
+    "difficulty": "advanced",
+    "equipment": [
+      "sled"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "upper_back",
+      "lower_back",
+      "abs_core",
+      "hip",
+      "knee"
+    ],
+    "description": "Walking while holding a sled strap overhead, loading the shoulders and core.",
+    "cues": [
+      "Hold the handles straight overhead",
+      "Lock your elbows and brace your core",
+      "Keep your ribs down, do not arch",
+      "Walk with short controlled steps",
+      "Lower your arms before you rest"
+    ],
+    "image_paths": [
+      "overhead-sled-walk/0.jpg",
+      "overhead-sled-walk/1.jpg"
+    ],
+    "source_id": "Sled_Overhead_Backward_Walk",
+    "source_images": [
+      "Sled_Overhead_Backward_Walk/0.jpg",
+      "Sled_Overhead_Backward_Walk/1.jpg"
+    ]
+  },
+  {
+    "name": "Russian twist",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "abs_core",
+      "obliques",
+      "hip"
+    ],
+    "description": "A seated core rotation turning your torso side to side.",
+    "cues": [
+      "Sit with your knees bent, feet light",
+      "Lean back until you feel your core work",
+      "Rotate your shoulders, not just your arms",
+      "Keep your back straight, never rounded",
+      "Move slowly and under control"
+    ],
+    "image_paths": [
+      "russian-twist/0.jpg",
+      "russian-twist/1.jpg"
+    ],
+    "source_id": "Russian_Twist",
+    "source_images": [
+      "Russian_Twist/0.jpg",
+      "Russian_Twist/1.jpg"
+    ]
+  },
+  {
+    "name": "Standing cable wood chop",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "abs_core",
+      "obliques",
+      "shoulder"
+    ],
+    "description": "A diagonal cable rotation pulling from high to low.",
+    "cues": [
+      "Set the pulley above shoulder height",
+      "Stand side on with feet planted",
+      "Pull the handle down across your body",
+      "Turn from your ribs, not your arms",
+      "Return slowly against the cable"
+    ],
+    "image_paths": [
+      "standing-cable-wood-chop/0.jpg",
+      "standing-cable-wood-chop/1.jpg"
+    ],
+    "source_id": "Standing_Cable_Wood_Chop",
+    "source_images": [
+      "Standing_Cable_Wood_Chop/0.jpg",
+      "Standing_Cable_Wood_Chop/1.jpg"
+    ]
+  },
+  {
+    "name": "Pallof press",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "shoulder"
+    ],
+    "description": "An anti-rotation hold pressing a cable straight out from your chest.",
+    "cues": [
+      "Stand side on to the pulley",
+      "Hold the handle at your chest",
+      "Press straight out and resist the twist",
+      "Keep your hips and shoulders square",
+      "Bring it back to your chest slowly"
+    ],
+    "image_paths": [
+      "pallof-press/0.jpg",
+      "pallof-press/1.jpg"
+    ],
+    "source_id": "Pallof_Press",
+    "source_images": [
+      "Pallof_Press/0.jpg",
+      "Pallof_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "Pallof press with rotation",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "shoulder"
+    ],
+    "description": "A Pallof press that finishes with a controlled turn away from the stack.",
+    "cues": [
+      "Stand side on and press the handle out",
+      "Rotate away from the pulley",
+      "Keep your arms straight throughout",
+      "Turn from your ribs, not your lower back",
+      "Come back to centre under control"
+    ],
+    "image_paths": [
+      "pallof-press-with-rotation/0.jpg",
+      "pallof-press-with-rotation/1.jpg"
+    ],
+    "source_id": "Pallof_Press_With_Rotation",
+    "source_images": [
+      "Pallof_Press_With_Rotation/0.jpg",
+      "Pallof_Press_With_Rotation/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable Russian twist",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "hip"
+    ],
+    "description": "A seated or standing torso rotation loaded by a cable.",
+    "cues": [
+      "Set the pulley at chest height",
+      "Stand side on with your arms straight",
+      "Rotate your torso away from the stack",
+      "Keep your hips facing forward",
+      "Control the return, do not let it snap"
+    ],
+    "image_paths": [
+      "cable-russian-twist/0.jpg",
+      "cable-russian-twist/1.jpg"
+    ],
+    "source_id": "Cable_Russian_Twists",
+    "source_images": [
+      "Cable_Russian_Twists/0.jpg",
+      "Cable_Russian_Twists/1.jpg"
+    ]
+  },
+  {
+    "name": "Standing cable lift",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "shoulder"
+    ],
+    "description": "A diagonal cable rotation pulling from low to high.",
+    "cues": [
+      "Set the pulley below knee height",
+      "Stand side on with feet planted",
+      "Pull the handle up across your body",
+      "Turn from your ribs, keep arms straight",
+      "Lower it slowly back down"
+    ],
+    "image_paths": [
+      "standing-cable-lift/0.jpg",
+      "standing-cable-lift/1.jpg"
+    ],
+    "source_id": "Standing_Cable_Lift",
+    "source_images": [
+      "Standing_Cable_Lift/0.jpg",
+      "Standing_Cable_Lift/1.jpg"
+    ]
+  },
+  {
+    "name": "Medicine ball full twist",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "beginner",
+    "equipment": [
+      "medicine ball"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "shoulder"
+    ],
+    "description": "A rotational throw or swing of a medicine ball across the body.",
+    "cues": [
+      "Hold the ball at chest height",
+      "Set your feet about shoulder width",
+      "Rotate your torso to one side",
+      "Let your back foot pivot freely",
+      "Control the ball back to centre"
+    ],
+    "image_paths": [
+      "medicine-ball-full-twist/0.jpg",
+      "medicine-ball-full-twist/1.jpg"
+    ],
+    "source_id": "Medicine_Ball_Full_Twist",
+    "source_images": [
+      "Medicine_Ball_Full_Twist/0.jpg",
+      "Medicine_Ball_Full_Twist/1.jpg"
+    ]
+  },
+  {
+    "name": "Plate twist",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "plate"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "hip"
+    ],
+    "description": "A seated rotation holding a weight plate out in front.",
+    "cues": [
+      "Sit with your knees bent, heels down",
+      "Hold the plate close to your chest",
+      "Lean back slightly and brace",
+      "Rotate side to side under control",
+      "Keep your back straight throughout"
+    ],
+    "image_paths": [
+      "plate-twist/0.jpg",
+      "plate-twist/1.jpg"
+    ],
+    "source_id": "Plate_Twist",
+    "source_images": [
+      "Plate_Twist/0.jpg",
+      "Plate_Twist/1.jpg"
+    ]
+  },
+  {
+    "name": "Landmine 180",
+    "category": "core",
+    "movement_pattern": "rotation",
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "lower_back",
+      "shoulder",
+      "hip"
+    ],
+    "description": "A standing rotation swinging a landmine barbell from hip to hip.",
+    "cues": [
+      "Anchor one end of the bar in a corner",
+      "Hold the far end at chest height",
+      "Swing the bar from hip to hip",
+      "Pivot your feet, do not twist your knees",
+      "Use a light load to start"
+    ],
+    "image_paths": [
+      "landmine-180/0.jpg",
+      "landmine-180/1.jpg"
+    ],
+    "source_id": "Landmine_180s",
+    "source_images": [
+      "Landmine_180s/0.jpg",
+      "Landmine_180s/1.jpg"
+    ]
+  },
+  {
+    "name": "Plank",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "shoulder",
+      "elbow",
+      "lower_back"
+    ],
+    "description": "An isometric hold on your forearms that braces the whole core.",
+    "cues": [
+      "Set your elbows under your shoulders",
+      "Squeeze your glutes to lock your hips",
+      "Keep your body in one straight line",
+      "Do not let your hips sag or pike",
+      "Breathe steadily through the hold"
+    ],
+    "image_paths": [
+      "plank/0.jpg",
+      "plank/1.jpg"
+    ],
+    "source_id": "Plank",
+    "source_images": [
+      "Plank/0.jpg",
+      "Plank/1.jpg"
+    ]
+  },
+  {
+    "name": "Dead bug",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "lower_back",
+      "hip"
+    ],
+    "description": "A floor exercise moving opposite arm and leg while keeping the spine still.",
+    "cues": [
+      "Lie on your back, arms up, knees bent",
+      "Press your lower back into the floor",
+      "Lower one arm and the opposite leg",
+      "Stop before your back lifts off",
+      "Move slowly and swap sides"
+    ],
+    "image_paths": [
+      "dead-bug/0.jpg",
+      "dead-bug/1.jpg"
+    ],
+    "source_id": "Dead_Bug",
+    "source_images": [
+      "Dead_Bug/0.jpg",
+      "Dead_Bug/1.jpg"
+    ]
+  },
+  {
+    "name": "Side plank",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "obliques",
+      "shoulder",
+      "elbow",
+      "hip"
+    ],
+    "description": "An isometric side hold that works the obliques and hips.",
+    "cues": [
+      "Lie on your side, elbow under shoulder",
+      "Stack your feet on top of each other",
+      "Lift your hips off the floor",
+      "Keep your body in one straight line",
+      "Drop to your bottom knee to make it easier"
+    ],
+    "image_paths": [
+      "side-plank/0.jpg",
+      "side-plank/1.jpg"
+    ],
+    "source_id": "Side_Bridge",
+    "source_images": [
+      "Side_Bridge/0.jpg",
+      "Side_Bridge/1.jpg"
+    ]
+  },
+  {
+    "name": "Crunch",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "neck",
+      "lower_back"
+    ],
+    "description": "A short range sit-up that curls the ribs towards the hips.",
+    "cues": [
+      "Lie on your back with knees bent",
+      "Rest your hands by your ears",
+      "Curl your ribs towards your hips",
+      "Do not pull on your neck",
+      "Lower slowly, do not flop down"
+    ],
+    "image_paths": [
+      "crunch/0.jpg",
+      "crunch/1.jpg"
+    ],
+    "source_id": "Crunches",
+    "source_images": [
+      "Crunches/0.jpg",
+      "Crunches/1.jpg"
+    ]
+  },
+  {
+    "name": "Reverse crunch",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "lower_back",
+      "hip"
+    ],
+    "description": "A crunch that lifts the hips instead of the shoulders.",
+    "cues": [
+      "Lie on your back, knees bent up",
+      "Press your lower back into the floor",
+      "Curl your hips off the floor",
+      "Keep the movement small and controlled",
+      "Lower slowly without swinging"
+    ],
+    "image_paths": [
+      "reverse-crunch/0.jpg",
+      "reverse-crunch/1.jpg"
+    ],
+    "source_id": "Reverse_Crunch",
+    "source_images": [
+      "Reverse_Crunch/0.jpg",
+      "Reverse_Crunch/1.jpg"
+    ]
+  },
+  {
+    "name": "Hanging leg raise",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight",
+      "bar"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "hip",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "lower_back"
+    ],
+    "description": "A core exercise raising straight legs while hanging from a bar.",
+    "cues": [
+      "Hang from the bar with straight arms",
+      "Set your shoulder blades down",
+      "Raise your legs with control",
+      "Avoid swinging or kicking up",
+      "Bend your knees to make it easier"
+    ],
+    "image_paths": [
+      "hanging-leg-raise/0.jpg",
+      "hanging-leg-raise/1.jpg"
+    ],
+    "source_id": "Hanging_Leg_Raise",
+    "source_images": [
+      "Hanging_Leg_Raise/0.jpg",
+      "Hanging_Leg_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable crunch",
+    "category": "core",
+    "movement_pattern": "isolation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "abs_core",
+      "lower_back",
+      "neck"
+    ],
+    "description": "A kneeling crunch loaded by a high cable and rope.",
+    "cues": [
+      "Kneel facing the high pulley",
+      "Hold the rope beside your head",
+      "Curl your ribs down towards your hips",
+      "Keep your hips still, do not hinge",
+      "Return slowly against the weight"
+    ],
+    "image_paths": [
+      "cable-crunch/0.jpg",
+      "cable-crunch/1.jpg"
+    ],
+    "source_id": "Cable_Crunch",
+    "source_images": [
+      "Cable_Crunch/0.jpg",
+      "Cable_Crunch/1.jpg"
+    ]
+  },
+  {
+    "name": "Running",
+    "category": "cardio",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "loaded_areas": [
+      "knee",
+      "ankle",
+      "shin",
+      "hip",
+      "calf",
+      "foot"
+    ],
+    "description": "Steady running outdoors or on a path for cardio fitness.",
+    "cues": [
+      "Start with an easy warm up walk",
+      "Keep your steps light and quiet",
+      "Land with your foot under your hips",
+      "Breathe in a steady rhythm",
+      "Build distance slowly week to week"
+    ],
+    "image_paths": [
+      "running/0.jpg",
+      "running/1.jpg"
+    ],
+    "source_id": "Trail_Running_Walking",
+    "source_images": [
+      "Trail_Running_Walking/0.jpg",
+      "Trail_Running_Walking/1.jpg"
+    ]
+  },
+  {
+    "name": "Jump rope",
+    "category": "cardio",
+    "movement_pattern": "isolation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "jump rope"
+    ],
+    "loaded_areas": [
+      "ankle",
+      "calf",
+      "knee",
+      "shin",
+      "foot",
+      "wrist"
+    ],
+    "description": "A skipping rope workout for conditioning and foot speed.",
+    "cues": [
+      "Set the rope length to armpit height",
+      "Turn the rope with your wrists",
+      "Keep your jumps low and light",
+      "Land on the balls of your feet",
+      "Start with short sets and rest"
+    ],
+    "image_paths": [
+      "jump-rope/0.jpg",
+      "jump-rope/1.jpg"
+    ],
+    "source_id": "Rope_Jumping",
+    "source_images": [
+      "Rope_Jumping/0.jpg",
+      "Rope_Jumping/1.jpg"
+    ]
+  },
+  {
+    "name": "Stationary bike",
+    "category": "cardio",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "quads"
+    ],
+    "description": "Indoor cycling on a stationary bike for low impact cardio.",
+    "cues": [
+      "Set the seat level with your hip",
+      "Your knee should stay slightly bent",
+      "Pedal in smooth even circles",
+      "Keep your shoulders relaxed",
+      "Raise resistance before raising speed"
+    ],
+    "image_paths": [
+      "stationary-bike/0.jpg",
+      "stationary-bike/1.jpg"
+    ],
+    "source_id": "Bicycling_Stationary",
+    "source_images": [
+      "Bicycling_Stationary/0.jpg",
+      "Bicycling_Stationary/1.jpg"
+    ]
+  },
+  {
+    "name": "Rowing machine",
+    "category": "cardio",
+    "movement_pattern": "isolation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "lower_back",
+      "upper_back",
+      "knee",
+      "hip",
+      "shoulder",
+      "elbow",
+      "lats"
+    ],
+    "description": "Indoor rowing, a full body cardio workout.",
+    "cues": [
+      "Drive with your legs first",
+      "Then lean back and pull to your ribs",
+      "Reverse the order on the way back",
+      "Keep your back flat, never rounded",
+      "Aim for smooth strokes, not fast ones"
+    ],
+    "image_paths": [
+      "rowing-machine/0.jpg",
+      "rowing-machine/1.jpg"
+    ],
+    "source_id": "Rowing_Stationary",
+    "source_images": [
+      "Rowing_Stationary/0.jpg",
+      "Rowing_Stationary/1.jpg"
+    ]
+  },
+  {
+    "name": "Elliptical trainer",
+    "category": "cardio",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hip",
+      "ankle",
+      "shoulder"
+    ],
+    "description": "A low impact cardio machine that mimics running without the pounding.",
+    "cues": [
+      "Stand tall and hold the handles lightly",
+      "Keep your whole foot on the pedal",
+      "Drive with your legs, not your arms",
+      "Keep a steady even rhythm",
+      "Add resistance to make it harder"
+    ],
+    "image_paths": [
+      "elliptical-trainer/0.jpg",
+      "elliptical-trainer/1.jpg"
+    ],
+    "source_id": "Elliptical_Trainer",
+    "source_images": [
+      "Elliptical_Trainer/0.jpg",
+      "Elliptical_Trainer/1.jpg"
+    ]
+  },
+  {
+    "name": "Dumbbell bicep curl",
+    "category": "pull",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "elbow",
+      "wrist",
+      "biceps"
+    ],
+    "description": "An elbow curl with a dumbbell in each hand.",
+    "cues": [
+      "Stand tall with arms at your sides",
+      "Keep your elbows pinned to your ribs",
+      "Curl the weights up to your shoulders",
+      "Do not swing your body to lift",
+      "Lower slowly all the way down"
+    ],
+    "image_paths": [
+      "dumbbell-bicep-curl/0.jpg",
+      "dumbbell-bicep-curl/1.jpg"
+    ],
+    "source_id": "Dumbbell_Bicep_Curl",
+    "source_images": [
+      "Dumbbell_Bicep_Curl/0.jpg",
+      "Dumbbell_Bicep_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "Barbell curl",
+    "category": "pull",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "barbell"
+    ],
+    "loaded_areas": [
+      "elbow",
+      "wrist",
+      "biceps",
+      "forearm"
+    ],
+    "description": "An elbow curl with a straight barbell.",
+    "cues": [
+      "Grip the bar about shoulder width",
+      "Keep your elbows at your sides",
+      "Curl the bar up to your chest",
+      "Keep your body still, no swinging",
+      "Lower under control to straight arms"
+    ],
+    "image_paths": [
+      "barbell-curl/0.jpg",
+      "barbell-curl/1.jpg"
+    ],
+    "source_id": "Barbell_Curl",
+    "source_images": [
+      "Barbell_Curl/0.jpg",
+      "Barbell_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "Hammer curl",
+    "category": "pull",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "elbow",
+      "wrist",
+      "biceps",
+      "forearm"
+    ],
+    "description": "A curl with palms facing in, working the forearm as well.",
+    "cues": [
+      "Hold the dumbbells with palms facing in",
+      "Keep your elbows at your sides",
+      "Curl straight up without turning",
+      "Keep your wrists firm and straight",
+      "Lower slowly to straight arms"
+    ],
+    "image_paths": [
+      "hammer-curl/0.jpg",
+      "hammer-curl/1.jpg"
+    ],
+    "source_id": "Hammer_Curls",
+    "source_images": [
+      "Hammer_Curls/0.jpg",
+      "Hammer_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "Triceps pushdown",
+    "category": "push",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "elbow",
+      "wrist",
+      "triceps",
+      "shoulder"
+    ],
+    "description": "A cable exercise straightening the elbows against a high pulley.",
+    "cues": [
+      "Stand tall facing the high pulley",
+      "Pin your elbows to your sides",
+      "Push the bar down to straight arms",
+      "Keep your elbows still throughout",
+      "Return slowly to chest height"
+    ],
+    "image_paths": [
+      "triceps-pushdown/0.jpg",
+      "triceps-pushdown/1.jpg"
+    ],
+    "source_id": "Triceps_Pushdown",
+    "source_images": [
+      "Triceps_Pushdown/0.jpg",
+      "Triceps_Pushdown/1.jpg"
+    ]
+  },
+  {
+    "name": "EZ-bar skullcrusher",
+    "category": "push",
+    "movement_pattern": "isolation",
+    "difficulty": "intermediate",
+    "equipment": [
+      "ez bar",
+      "bench"
+    ],
+    "loaded_areas": [
+      "elbow",
+      "wrist",
+      "triceps",
+      "shoulder"
+    ],
+    "description": "A lying triceps extension lowering an EZ bar towards your forehead.",
+    "cues": [
+      "Lie on a bench holding the bar up",
+      "Keep your upper arms still and vertical",
+      "Bend your elbows to lower the bar",
+      "Stop just above your forehead",
+      "Straighten your arms without locking hard"
+    ],
+    "image_paths": [
+      "ez-bar-skullcrusher/0.jpg",
+      "ez-bar-skullcrusher/1.jpg"
+    ],
+    "source_id": "EZ-Bar_Skullcrusher",
+    "source_images": [
+      "EZ-Bar_Skullcrusher/0.jpg",
+      "EZ-Bar_Skullcrusher/1.jpg"
+    ]
+  },
+  {
+    "name": "Lying leg curl",
+    "category": "legs",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "hamstring",
+      "hip"
+    ],
+    "description": "A machine exercise bending the knees against a pad.",
+    "cues": [
+      "Lie face down with the pad at your heels",
+      "Keep your hips pressed into the bench",
+      "Curl your heels towards your glutes",
+      "Squeeze briefly at the top",
+      "Lower slowly to straight legs"
+    ],
+    "image_paths": [
+      "lying-leg-curl/0.jpg",
+      "lying-leg-curl/1.jpg"
+    ],
+    "source_id": "Lying_Leg_Curls",
+    "source_images": [
+      "Lying_Leg_Curls/0.jpg",
+      "Lying_Leg_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "Leg extension",
+    "category": "legs",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "knee",
+      "quads"
+    ],
+    "description": "A machine exercise straightening the knees against a pad.",
+    "cues": [
+      "Set the pad just above your ankles",
+      "Sit back against the backrest",
+      "Straighten your legs smoothly",
+      "Pause briefly at the top",
+      "Lower slowly, do not let it drop"
+    ],
+    "image_paths": [
+      "leg-extension/0.jpg",
+      "leg-extension/1.jpg"
+    ],
+    "source_id": "Leg_Extensions",
+    "source_images": [
+      "Leg_Extensions/0.jpg",
+      "Leg_Extensions/1.jpg"
+    ]
+  },
+  {
+    "name": "Standing calf raise",
+    "category": "legs",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "loaded_areas": [
+      "ankle",
+      "calf",
+      "foot",
+      "knee"
+    ],
+    "description": "Rising onto your toes against resistance to work the calves.",
+    "cues": [
+      "Place the balls of your feet on the step",
+      "Let your heels drop for a stretch",
+      "Rise up as high as you can",
+      "Pause at the top for a second",
+      "Lower slowly under control"
+    ],
+    "image_paths": [
+      "standing-calf-raise/0.jpg",
+      "standing-calf-raise/1.jpg"
+    ],
+    "source_id": "Standing_Calf_Raises",
+    "source_images": [
+      "Standing_Calf_Raises/0.jpg",
+      "Standing_Calf_Raises/1.jpg"
+    ]
+  },
+  {
+    "name": "Side lateral raise",
+    "category": "push",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbell"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "trapezius"
+    ],
+    "description": "Raising dumbbells out to the sides to work the side shoulders.",
+    "cues": [
+      "Hold the dumbbells at your sides",
+      "Keep a slight bend in your elbows",
+      "Raise your arms out to shoulder height",
+      "Lead with your elbows, not your hands",
+      "Lower slowly, do not swing"
+    ],
+    "image_paths": [
+      "side-lateral-raise/0.jpg",
+      "side-lateral-raise/1.jpg"
+    ],
+    "source_id": "Side_Lateral_Raise",
+    "source_images": [
+      "Side_Lateral_Raise/0.jpg",
+      "Side_Lateral_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "Cable rear delt fly",
+    "category": "pull",
+    "movement_pattern": "isolation",
+    "difficulty": "beginner",
+    "equipment": [
+      "cable"
+    ],
+    "loaded_areas": [
+      "shoulder",
+      "elbow",
+      "upper_back",
+      "trapezius"
+    ],
+    "description": "A cable fly pulling the arms apart to work the rear shoulders.",
+    "cues": [
+      "Set both pulleys at shoulder height",
+      "Cross the cables and grip opposite handles",
+      "Pull your arms apart and back",
+      "Keep a slight bend in your elbows",
+      "Use a light weight and go slow"
+    ],
+    "image_paths": [
+      "cable-rear-delt-fly/0.jpg",
+      "cable-rear-delt-fly/1.jpg"
+    ],
+    "source_id": "Cable_Rear_Delt_Fly",
+    "source_images": [
+      "Cable_Rear_Delt_Fly/0.jpg",
+      "Cable_Rear_Delt_Fly/1.jpg"
+    ]
+  }
+]
