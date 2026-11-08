@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert, ActivityIndicator, KeyboardAvoidingView, Platform } from 'react-native'
 import { supabase } from '../lib/supabase'
+import { useSubmitLock } from '../hooks/useSubmitLock'
 
 type Props = { email: string; onBack: () => void }
 
@@ -11,33 +12,35 @@ const CODE_LENGTH = 6
 
 export default function VerifyEmailScreen({ email, onBack }: Props) {
   const [code, setCode] = useState('')
-  const [loading, setLoading] = useState(false)
-  const [resending, setResending] = useState(false)
+  // Separate locks: resending a code must not be blocked by a verify still in
+  // flight, and neither may fire twice.
+  const { submitting: loading, run: runVerify } = useSubmitLock()
+  const { submitting: resending, run: runResend } = useSubmitLock()
 
   async function handleVerify() {
-    setLoading(true)
-    // 'email' verifies a passwordless OTP sign-in code. On first sign-in this
-    // also creates the user and persists the onboarding data passed to
-    // signInWithOtp.
-    const { error } = await supabase.auth.verifyOtp({
-      email,
-      token: code,
-      type: 'email',
+    await runVerify(async () => {
+      // 'email' verifies a passwordless OTP sign-in code. On first sign-in this
+      // also creates the user and persists the onboarding data passed to
+      // signInWithOtp.
+      const { error } = await supabase.auth.verifyOtp({
+        email,
+        token: code,
+        type: 'email',
+      })
+      // On success verifyOtp sets the session, which fires onAuthStateChange
+      // and lets the root layout move off this screen on its own.
+      if (error) Alert.alert('Could not verify', error.message)
     })
-    // On success verifyOtp sets the session, which fires onAuthStateChange and
-    // lets App.tsx move off this screen on its own.
-    if (error) Alert.alert('Could not verify', error.message)
-    setLoading(false)
   }
 
   async function handleResend() {
-    setResending(true)
-    // Passwordless resend is just another OTP request; auth.resend only covers
-    // signup/email-change/phone confirmations, not sign-in codes.
-    const { error } = await supabase.auth.signInWithOtp({ email })
-    if (error) Alert.alert('Could not resend', error.message)
-    else Alert.alert('Code sent', `We sent a new code to ${email}.`)
-    setResending(false)
+    await runResend(async () => {
+      // Passwordless resend is just another OTP request; auth.resend only
+      // covers signup/email-change/phone confirmations, not sign-in codes.
+      const { error } = await supabase.auth.signInWithOtp({ email })
+      if (error) Alert.alert('Could not resend', error.message)
+      else Alert.alert('Code sent', `We sent a new code to ${email}.`)
+    })
   }
 
   const canSubmit = code.length === CODE_LENGTH && !loading

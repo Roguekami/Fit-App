@@ -8,6 +8,7 @@ import {
   ScrollView,
   KeyboardAvoidingView,
   Platform,
+  Alert,
 } from 'react-native'
 import DateField from '../../components/DateField'
 import ProgressBar from '../../components/onboarding/ProgressBar'
@@ -15,6 +16,9 @@ import OptionCard from '../../components/onboarding/OptionCard'
 import UnitToggle from '../../components/onboarding/UnitToggle'
 import AgeGateErrorScreen from './AgeGateErrorScreen'
 import { parseIsoDate, calculateAge } from '../../lib/date'
+import { describeError, logError } from '../../lib/errors'
+import { savePendingOnboarding } from '../../lib/pendingOnboarding'
+import { useSubmitLock } from '../../hooks/useSubmitLock'
 import {
   Goal,
   Sex,
@@ -24,16 +28,31 @@ import {
   OnboardingData,
 } from '../../types/onboarding'
 
+// 'pre-auth'  the original flow: answers are stashed locally, then the user
+//             signs in and the profile gate writes them to the profile.
+// 'post-auth' the gate found an incomplete profile after sign-in, so the same
+//             questions run with the answers saved straight to profiles.
+export type QuestionsMode = 'pre-auth' | 'post-auth'
+
 type Props = {
-  onBack: () => void
-  onComplete: (data: OnboardingData) => void
+  mode?: QuestionsMode
+  onBack?: () => void
+  onComplete: (data: OnboardingData) => void | Promise<void>
+  /** post-auth only: the DOB answered was under 18. */
+  onUnderage?: () => void
 }
 
 const TOTAL_STEPS = 8
 
-export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
+export default function ProfileQuestionsScreen({
+  mode = 'pre-auth',
+  onBack,
+  onComplete,
+  onUnderage,
+}: Props) {
   const [step, setStep] = useState(1)
   const [blocked, setBlocked] = useState(false)
+  const { submitting, run } = useSubmitLock()
 
   // Answers. All optional until submit; validation per step gates Continue.
   const [dob, setDob] = useState('')
@@ -52,7 +71,9 @@ export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
   if (blocked) return <AgeGateErrorScreen />
 
   function goBack() {
-    if (step === 1) onBack()
+    // In post-auth mode step 1 has no back button, so there is no way out to
+    // Home until the profile is complete.
+    if (step === 1) onBack?.()
     else setStep(step - 1)
   }
 
@@ -95,6 +116,9 @@ export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
       if (!parsed) return
       if (calculateAge(parsed) < 18) {
         setBlocked(true)
+        // Pre-auth there is no account yet; post-auth the gate signs the
+        // already-authenticated user out.
+        if (mode === 'post-auth') onUnderage?.()
         return
       }
     }
@@ -103,6 +127,10 @@ export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
       return
     }
     // Final submit.
+    void submit()
+  }
+
+  async function submit() {
     const data: OnboardingData = {
       date_of_birth: dob,
       goal: goal!,
@@ -113,10 +141,25 @@ export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
       training_days_per_week: daysPerWeek!,
       display_name: displayName.trim(),
     }
-    onComplete(data)
+
+    await run(async () => {
+      try {
+        // Pre-auth: persist before leaving for the auth screen, so the answers
+        // survive an OAuth round trip (which cannot carry metadata) and an app
+        // restart mid-sign-in.
+        if (mode === 'pre-auth') await savePendingOnboarding(data)
+        await onComplete(data)
+      } catch (err) {
+        // PostgrestError is a plain object, not an Error, so String(err) would
+        // show "[object Object]" and hide the only useful part.
+        logError('[onboarding] save failed', err)
+        Alert.alert('Could not save', describeError(err))
+      }
+    })
   }
 
-  const continueLabel = step === TOTAL_STEPS ? 'Create account' : 'Continue'
+  const continueLabel =
+    step < TOTAL_STEPS ? 'Continue' : mode === 'post-auth' ? 'Finish' : 'Create account'
 
   return (
     <KeyboardAvoidingView
@@ -138,8 +181,8 @@ export default function ProfileQuestionsScreen({ onBack, onComplete }: Props) {
 
       <View style={styles.footer}>
         <TouchableOpacity
-          style={[styles.cta, !canContinue() && styles.ctaDisabled]}
-          disabled={!canContinue()}
+          style={[styles.cta, (!canContinue() || submitting) && styles.ctaDisabled]}
+          disabled={!canContinue() || submitting}
           onPress={goNext}
           activeOpacity={0.85}
         >

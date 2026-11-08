@@ -46,3 +46,8 @@ export function calculateAge(dob: Date, today: Date = new Date()): number {
 export function yearsAgo(years: number, from: Date = new Date()): Date {
   return new Date(from.getFullYear() - years, from.getMonth(), from.getDate())
 }
+
+/** Shifts a date by whole days. Negative deltas walk backwards. */
+export function shiftDays(date: Date, delta: number): Date {
+  return new Date(date.getFullYear(), date.getMonth(), date.getDate() + delta)
+}

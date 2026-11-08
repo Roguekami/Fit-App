@@ -10,8 +10,11 @@ import { OnboardingData } from '../types/onboarding'
 //                                -> (have account -> auth, no data)
 // There is no signup vs sign-in distinction anymore: it's one passwordless OTP
 // flow. The only difference is whether onboarding data rides along.
-// All state is in-memory. If the user quits before signing in,
-// everything is dropped on purpose.
+// The step state is in-memory, but the answers themselves are stashed in
+// AsyncStorage by the questions screen before it hands off to auth, so they
+// survive an OAuth round trip or a restart mid-sign-in. The profile gate in
+// the root layout writes them to the profile once a session exists, and
+// catches anyone who took "I already have an account" without an account.
 type PreAuthStep =
   | { kind: 'slides' }
   | { kind: 'questions' }

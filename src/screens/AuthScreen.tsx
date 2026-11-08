@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert, ActivityIndicator, KeyboardAvoidingView, Platform } from 'react-native'
 import { supabase } from '../lib/supabase'
+import { useSubmitLock } from '../hooks/useSubmitLock'
 import { signInWithProvider } from '../lib/oauth'
 import VerifyEmailScreen from './VerifyEmailScreen'
 import { OnboardingData } from '../types/onboarding'
@@ -11,39 +12,41 @@ type Props = {
 
 export default function AuthScreen({ onboardingData }: Props) {
   const [email, setEmail] = useState('')
-  const [loading, setLoading] = useState(false)
   const [pendingEmail, setPendingEmail] = useState<string | null>(null)
+  // One lock for all three buttons: firing an OTP request and an OAuth round
+  // trip at the same time would race two sign-ins against each other.
+  const { submitting: loading, run } = useSubmitLock()
 
   async function handleEmailSubmit() {
-    setLoading(true)
-    // Passwordless OTP sign-in: Supabase emails a code that expires per the
-    // dashboard's OTP Expiry setting. On first sign-in the new user is created
-    // and options.data is attached to the user record (onboarding profile).
-    const { error } = await supabase.auth.signInWithOtp({
-      email,
-      options: { data: onboardingData ?? {} },
+    await run(async () => {
+      // Passwordless OTP sign-in: Supabase emails a code that expires per the
+      // dashboard's OTP Expiry setting. On first sign-in the new user is
+      // created and options.data is attached to the user record.
+      const { error } = await supabase.auth.signInWithOtp({
+        email,
+        options: { data: onboardingData ?? {} },
+      })
+      if (error) Alert.alert('Error', error.message)
+      else setPendingEmail(email)
     })
-    if (error) Alert.alert('Error', error.message)
-    else setPendingEmail(email)
-    setLoading(false)
   }
 
   async function handleOAuth(provider: 'google' | 'apple') {
-    setLoading(true)
-    try {
-      // A null result means the user cancelled, which needs no alert.
-      await signInWithProvider(provider)
-    } catch (err) {
-      Alert.alert('Sign in failed', err instanceof Error ? err.message : String(err))
-    }
-    setLoading(false)
+    await run(async () => {
+      try {
+        // A null result means the user cancelled, which needs no alert.
+        await signInWithProvider(provider)
+      } catch (err) {
+        Alert.alert('Sign in failed', err instanceof Error ? err.message : String(err))
+      }
+    })
   }
 
   if (pendingEmail) {
     return <VerifyEmailScreen email={pendingEmail} onBack={() => setPendingEmail(null)} />
   }
 
-  return (
+  return ( 
     <KeyboardAvoidingView
       style={styles.container}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
@@ -76,26 +79,23 @@ export default function AuthScreen({ onboardingData }: Props) {
           )}
         </TouchableOpacity>
 
-        {/* OAuth hides when carrying onboarding data: Google and Apple cannot
-            pass arbitrary metadata through the OAuth round trip, so the 8
-            answers would be dropped. */}
-        {!onboardingData && (
-          <>
-            <View style={styles.divider}>
-              <View style={styles.dividerLine} />
-              <Text style={styles.dividerText}>or</Text>
-              <View style={styles.dividerLine} />
-            </View>
+        {/* OAuth is always offered now. Google and Apple cannot pass
+            arbitrary metadata through the round trip, but the stepper stashes
+            the 8 answers in AsyncStorage before sending the user here, and the
+            profile gate writes them once a session exists. */}
+        <View style={styles.divider}>
+          <View style={styles.dividerLine} />
+          <Text style={styles.dividerText}>or</Text>
+          <View style={styles.dividerLine} />
+        </View>
 
-            <TouchableOpacity style={styles.socialButton} onPress={() => handleOAuth('google')} disabled={loading}>
-              <Text style={styles.socialButtonText}>Continue with Google</Text>
-            </TouchableOpacity>
+        <TouchableOpacity style={styles.socialButton} onPress={() => handleOAuth('google')} disabled={loading}>
+          <Text style={styles.socialButtonText}>Continue with Google</Text>
+        </TouchableOpacity>
 
-            <TouchableOpacity style={styles.socialButton} onPress={() => handleOAuth('apple')} disabled={loading}>
-              <Text style={styles.socialButtonText}>Continue with Apple</Text>
-            </TouchableOpacity>
-          </>
-        )}
+        <TouchableOpacity style={styles.socialButton} onPress={() => handleOAuth('apple')} disabled={loading}>
+          <Text style={styles.socialButtonText}>Continue with Apple</Text>
+        </TouchableOpacity>
       </View>
     </KeyboardAvoidingView>
   )

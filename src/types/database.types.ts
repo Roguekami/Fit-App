@@ -135,6 +135,50 @@ export type Database = {
           },
         ]
       }
+      // NOTE: bridge-patched by hand on 2026-10-27. The DB migration adding
+      // this table had not run yet when the types were regenerated; a clean
+      // regen after the migration lands will overwrite with the same shape.
+      daily_intentions: {
+        Row: {
+          completed: boolean | null
+          created_at: string
+          id: string
+          intention_date: string
+          intention_text: string
+          reminder_time: string | null
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          completed?: boolean | null
+          created_at?: string
+          id?: string
+          intention_date?: string
+          intention_text: string
+          reminder_time?: string | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          completed?: boolean | null
+          created_at?: string
+          id?: string
+          intention_date?: string
+          intention_text?: string
+          reminder_time?: string | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "daily_intentions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       exercises: {
         Row: {
           category: Database["public"]["Enums"]["exercise_category"]
@@ -823,7 +867,7 @@ export type Database = {
           country: string | null
           created_at: string
           current_weight_kg: number | null
-          date_of_birth: string
+          date_of_birth: string | null
           display_name: string | null
           experience_level:
             | Database["public"]["Enums"]["experience_level"]
@@ -833,13 +877,14 @@ export type Database = {
           id: string
           sex: Database["public"]["Enums"]["sex_enum"] | null
           timezone: string
+          training_days_per_week: number | null
         }
         Insert: {
           activity_level?: Database["public"]["Enums"]["activity_level"] | null
           country?: string | null
           created_at?: string
           current_weight_kg?: number | null
-          date_of_birth: string
+          date_of_birth?: string | null
           display_name?: string | null
           experience_level?:
             | Database["public"]["Enums"]["experience_level"]
@@ -849,13 +894,14 @@ export type Database = {
           id: string
           sex?: Database["public"]["Enums"]["sex_enum"] | null
           timezone?: string
+          training_days_per_week?: number | null
         }
         Update: {
           activity_level?: Database["public"]["Enums"]["activity_level"] | null
           country?: string | null
           created_at?: string
           current_weight_kg?: number | null
-          date_of_birth?: string
+          date_of_birth?: string | null
           display_name?: string | null
           experience_level?:
             | Database["public"]["Enums"]["experience_level"]
@@ -865,6 +911,7 @@ export type Database = {
           id?: string
           sex?: Database["public"]["Enums"]["sex_enum"] | null
           timezone?: string
+          training_days_per_week?: number | null
         }
         Relationships: []
       }
@@ -1252,6 +1299,15 @@ export type Database = {
         | "groin"
         | "calf"
         | "shin"
+        | "biceps"
+        | "triceps"
+        | "forearm"
+        | "trapezius"
+        | "lats"
+        | "obliques"
+        | "glutes"
+        | "quads"
+        | "hand"
         | "other"
       calorie_target_source: "calculated" | "user_override"
       commitment_type: "trained" | "logged_meals" | "habit" | "custom"
@@ -1437,6 +1493,10 @@ export const Constants = {
         "active",
         "very_active",
       ],
+      // NOTE: bridge-patched by hand to include the 9 new muscle-group values.
+      // The regen on 2026-10-27 did NOT include these — either the DB migration
+      // wasn't applied yet, or the regen ran against an older project. A clean
+      // regen after the migration lands will overwrite this with the same shape.
       body_area: [
         "knee",
         "hip",
@@ -1454,6 +1514,15 @@ export const Constants = {
         "groin",
         "calf",
         "shin",
+        "biceps",
+        "triceps",
+        "forearm",
+        "trapezius",
+        "lats",
+        "obliques",
+        "glutes",
+        "quads",
+        "hand",
         "other",
       ],
       calorie_target_source: ["calculated", "user_override"],

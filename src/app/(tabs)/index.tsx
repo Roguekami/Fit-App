@@ -1,6 +1,9 @@
-import { ScrollView, View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native'
+import { ScrollView, View, Text, TouchableOpacity, StyleSheet } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useAuth } from '../../hooks/useAuth'
+import InjuriesCard from '../../components/home/InjuriesCard'
+import IntentionCard from '../../components/home/IntentionCard'
+import HabitsStrip from '../../components/home/HabitsStrip'
 
 function greetingForNow(): string {
   const hour = new Date().getHours()
@@ -46,38 +49,14 @@ export default function HomeScreen() {
           </TouchableOpacity>
         </Card>
 
-        {/* Active injuries */}
-        <Card>
-          <Text style={styles.cardLabel}>Active injuries</Text>
-          <Text style={styles.cardSubhead}>No active injuries</Text>
-          <Text style={styles.cardMuted}>Log one if something&apos;s bothering you.</Text>
-        </Card>
+        {/* Active injuries — live data, routes to /injuries/log on tap. */}
+        <InjuriesCard />
 
-        {/* Daily intention */}
-        <Card>
-          <Text style={styles.cardLabel}>Today&apos;s focus</Text>
-          <Text style={styles.cardSubhead}>Set today&apos;s focus</Text>
-          <TextInput
-            style={styles.intentionInput}
-            placeholder="What matters most today?"
-            placeholderTextColor="#A0907D"
-            multiline
-          />
-        </Card>
+        {/* Daily intention — live data, three states + habit stub. */}
+        <IntentionCard />
 
-        {/* Habits */}
-        <Card>
-          <Text style={styles.cardLabel}>Habits</Text>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            contentContainerStyle={styles.habitRow}
-          >
-            <TouchableOpacity activeOpacity={0.85} style={styles.habitAddChip}>
-              <Text style={styles.habitAddChipText}>+ Add a habit</Text>
-            </TouchableOpacity>
-          </ScrollView>
-        </Card>
+        {/* Habits — live data: chips with streaks, check circles, + Add. */}
+        <HabitsStrip />
       </ScrollView>
     </SafeAreaView>
   )
@@ -127,14 +106,4 @@ const styles = StyleSheet.create({
     textAlignVertical: 'top',
   },
 
-  habitRow: { paddingVertical: 4, gap: 10 },
-  habitAddChip: {
-    borderWidth: 1,
-    borderColor: '#E8DFD0',
-    borderRadius: 999,
-    paddingHorizontal: 16,
-    paddingVertical: 10,
-    backgroundColor: '#F2EDE4',
-  },
-  habitAddChipText: { fontSize: 14, fontWeight: '500', color: '#6B2737' },
 })
