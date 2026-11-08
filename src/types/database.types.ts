@@ -1363,6 +1363,7 @@ export type Database = {
         | "lunge"
         | "rotation"
         | "isolation"
+        | "core"
       session_source: "manual" | "health_sync"
       severity: "mild" | "moderate" | "severe"
       sex_enum: "male" | "female"
@@ -1583,6 +1584,7 @@ export const Constants = {
         "lunge",
         "rotation",
         "isolation",
+        "core",
       ],
       session_source: ["manual", "health_sync"],
       severity: ["mild", "moderate", "severe"],

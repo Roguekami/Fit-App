@@ -51,6 +51,7 @@ const PATTERNS: Pattern[] = [
   'lunge',
   'rotation',
   'isolation',
+  'core',
 ]
 const BODY_AREAS: BodyArea[] = [
   'knee',
