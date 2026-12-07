@@ -37,11 +37,11 @@ export default function HomeScreen() {
       <ScrollView contentContainerStyle={[styles.scroll, { paddingBottom: navClearance }]} showsVerticalScrollIndicator={false}>
         {/* Greeting */}
         <View style={styles.header}>
+          <OfflineLine />
           <Text style={styles.greeting}>
             {greetingForNow()}, {displayName}
           </Text>
           <Text style={styles.date}>{formatToday()}</Text>
-          <OfflineLine />
         </View>
 
         {/* Today's workout */}
