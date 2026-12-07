@@ -60,9 +60,12 @@ export default function DateField({ value, onChange, placeholder = 'YYYY-MM-DD' 
         autoCorrect={false}
       />
 
-      <TouchableOpacity style={styles.pickButton} onPress={openPicker}>
-        <Text style={styles.pickButtonText}>Pick a date</Text>
-      </TouchableOpacity>
+      {/* The native picker has no web version; there the date is typed. */}
+      {Platform.OS !== 'web' && (
+        <TouchableOpacity style={styles.pickButton} onPress={openPicker}>
+          <Text style={styles.pickButtonText}>Pick a date</Text>
+        </TouchableOpacity>
+      )}
 
       {showIosPicker && (
         <View style={styles.pickerWrap}>

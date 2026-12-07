@@ -1,6 +1,12 @@
 import * as Linking from 'expo-linking'
+import * as WebBrowser from 'expo-web-browser'
 import { Session } from '@supabase/supabase-js'
 import { supabase } from './supabase'
+
+// Web: when this page is the sign-in popup returning, hand the URL back to the
+// window that opened it and close. Does nothing on native. It lives here because
+// this module loads on every route, including the one the popup lands on.
+WebBrowser.maybeCompleteAuthSession()
 
 // Path Supabase redirects back to after the user clicks a confirmation or
 // magic link. Built through createURL so it resolves to the right scheme in

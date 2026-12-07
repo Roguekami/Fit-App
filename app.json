@@ -20,6 +20,13 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "output": "single",
+      "name": "FitApp",
+      "shortName": "FitApp",
+      "themeColor": "#F2EDE4",
+      "backgroundColor": "#F2EDE4",
+      "display": "standalone",
+      "orientation": "portrait",
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
