@@ -42,6 +42,30 @@ Also read `AGENTS.md`: Expo breaks APIs each SDK, so fetch the versioned docs be
 
 - `.env` holds `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY`. It is gitignored. Never commit it, never print keys, never prefix the service role key with `EXPO_PUBLIC_`.
 
+## Safety rules
+
+- Run `git status` before starting, and again before any destructive command. If the tree is not clean at the start, stop and tell Ehimen.
+- Do not change RLS policies, grants, triggers or tables unless the task says so. Give SQL to run instead.
+
+## Code helpers
+
+- Errors: use `describeError` / `logError` from `src/lib/errors.ts`. Never show `[object Object]`.
+- Double taps: `useSafeNavigate` for navigation, `useSubmitLock` on every save button.
+
+## Database and seed
+
+- `src/types/database.types.ts` is hand-patched (type generation fails on Windows). Keep it in sync when the schema changes.
+- A Postgres 42501 "permission denied" means a missing GRANT, not a bad key. A bad key is a 401. Do not add or change API keys to fix a 42501.
+- The exercise catalogue source of truth is `scripts/data/exercise-seed.json`. Change data there and re-run `npm run seed:exercises`, never edit rows directly.
+
+## Project facts and dev scripts
+
+- Ehimen tests on an Android phone with Expo Go. You cannot run the app on a device, so never claim a UI works there; say what to check.
+- Supabase redirect URLs: `exp://**` and `fitapp://auth-callback`.
+- `tsconfig.json` includes `src/**/*.ts` plus tsx and Expo types; `scripts/` is outside the typecheck on purpose (no `@types/node`).
+- `npm run otp -- <email>`: sign in without email. `--dob=YYYY-MM-DD` creates a complete user. `--delete` only on `@example.com` or `+test` emails.
+- `npm run seed:exercise-images` then `npm run seed:exercises` (`--dry-run` supported).
+
 ## Workflow
 
 Claude Code writes the code. Chat Claude writes one complete prompt per stage; Ehimen pastes it here. Follow the prompt exactly, lint and typecheck before declaring done, report back with files changed, anything you deviated from and why, and how Ehimen tests it on his phone.
