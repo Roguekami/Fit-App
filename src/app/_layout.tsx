@@ -5,6 +5,12 @@ import { AuthProvider, useAuth } from '../hooks/useAuth'
 import { HabitsProvider } from '../hooks/useHabits'
 import { ProfileGateProvider, useProfileGate } from '../hooks/useProfileGate'
 import AgeGateErrorScreen from '../screens/onboarding/AgeGateErrorScreen'
+import InstallGuide from '../components/pwa/InstallGuide'
+import UpdatePrompt from '../components/pwa/UpdatePrompt'
+import { ToastProvider } from '../components/ui/Toast'
+import '../lib/webAlert'
+import { useAppFonts } from '../theme/fonts'
+import { colors } from '../theme/tokens'
 
 // Every screen is declared on one Stack that mounts once and stays mounted.
 // Auth gating happens through <Redirect> inside (tabs)/_layout and sign-in,
@@ -15,12 +21,13 @@ import AgeGateErrorScreen from '../screens/onboarding/AgeGateErrorScreen'
 function RootNavigator() {
   const { loading, callbackError } = useAuth()
   const { status, recheck } = useProfileGate()
+  const fontsReady = useAppFonts()
 
   useEffect(() => {
     if (callbackError) Alert.alert('Sign in link problem', callbackError)
   }, [callbackError])
 
-  if (loading || status === 'checking') return <Splash />
+  if (!fontsReady || loading || status === 'checking') return <Splash />
 
   // Terminal: the user answered a DOB under 18 after signing in and has been
   // signed out. Nothing to navigate to.
@@ -34,7 +41,7 @@ function RootNavigator() {
   const needsProfile = status === 'incomplete'
 
   return (
-    <Stack screenOptions={{ headerShown: false }}>
+    <Stack screenOptions={{ headerShown: false, title: 'FitApp' }}>
       <Stack.Protected guard={needsProfile}>
         <Stack.Screen name="onboarding/profile" />
       </Stack.Protected>
@@ -54,7 +61,7 @@ function RootNavigator() {
 function Splash() {
   return (
     <View style={styles.centered}>
-      <ActivityIndicator size="large" color="#6B2737" />
+      <ActivityIndicator size="large" color={colors.accent} />
     </View>
   )
 }
@@ -76,7 +83,11 @@ export default function RootLayout() {
     <AuthProvider>
       <ProfileGateProvider>
         <HabitsProvider>
-          <RootNavigator />
+          <ToastProvider>
+            <RootNavigator />
+            <UpdatePrompt />
+            <InstallGuide />
+          </ToastProvider>
         </HabitsProvider>
       </ProfileGateProvider>
     </AuthProvider>

@@ -4,6 +4,8 @@ import { useAuth } from '../../hooks/useAuth'
 import InjuriesCard from '../../components/home/InjuriesCard'
 import IntentionCard from '../../components/home/IntentionCard'
 import HabitsStrip from '../../components/home/HabitsStrip'
+import { useNavClearance } from '../../components/nav/metrics'
+import OfflineLine from '../../components/ui/OfflineLine'
 
 function greetingForNow(): string {
   const hour = new Date().getHours()
@@ -26,18 +28,20 @@ function Card({ children }: { children: React.ReactNode }) {
 
 export default function HomeScreen() {
   const { session } = useAuth()
+  const navClearance = useNavClearance()
   const displayName =
     (session?.user?.user_metadata?.display_name as string | undefined)?.trim() || 'there'
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
-      <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={[styles.scroll, { paddingBottom: navClearance }]} showsVerticalScrollIndicator={false}>
         {/* Greeting */}
         <View style={styles.header}>
           <Text style={styles.greeting}>
             {greetingForNow()}, {displayName}
           </Text>
           <Text style={styles.date}>{formatToday()}</Text>
+          <OfflineLine />
         </View>
 
         {/* Today's workout */}
@@ -64,7 +68,7 @@ export default function HomeScreen() {
 
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: '#F2EDE4' },
-  scroll: { padding: 20, paddingBottom: 32 },
+  scroll: { padding: 20 },
   header: { marginBottom: 20 },
   greeting: { fontSize: 24, fontWeight: '500', color: '#1F1A15' },
   date: { fontSize: 14, color: '#78685A', marginTop: 4 },
