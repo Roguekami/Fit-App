@@ -13,7 +13,7 @@ Read when planning a feature or when a product question comes up. Move a questio
 | `core` movement pattern added for planks, dead bugs, crunches | Keeps core swaps among core exercises |
 | Fix catalogue data in the seed JSON, never SQL | Seed is the source of truth |
 | Anonymous sign-in for testers, dev builds only, toggle off when not testing | Resend can't email testers; no captcha yet |
-| Heading font Bricolage Grotesque, body Instrument Sans, adire motif | App needed its own feel |
+| Archivo is the one font family (condensed for display), adire motif | App needed its own feel |
 
 ## Open questions
 

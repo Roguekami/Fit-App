@@ -30,8 +30,8 @@ Amber is for safety only (injury flags, fasting warnings, calorie overshoot, com
 
 ## The FitApp look
 
-1. Type: display `Bricolage Grotesque` (titles 32 to 34px, -0.7px tracking; section headings; hero numbers). Body `Instrument Sans` (15 body, 13 secondary, 12 captions, 11 min). Both Google Fonts, load in Expo via `@expo-google-fonts`
-2. Hero numbers: one key number per screen at 44 to 72px in the display face, tabular figures, small unit beside it
+1. Type: `Archivo` is the one family. Display is Archivo Condensed Medium with tight tracking (104px hero numbers, 40px tab page titles, 32px pushed screen and form titles; section headings). Body is Archivo (15 body, 13 secondary, 12 captions, 11 min). Weights 400 and 500, bundled in `assets/fonts/`
+2. Hero numbers: one key number per screen at 104px in the display face, tabular figures, small unit beside it
 3. Adire motif: small geometric mark (concentric circles, diamond, concentric circles) inspired by adire cloth. Once per screen max, only on empty states, milestone/completion moments and hero cards
 4. Voice: plain, warm, direct, like a steady friend. No hype, no guilt, no exclamation marks. Direct about the user's habits, neutral about others, never comparative. Health screens carry "Guidance, not medical advice."
 5. Restraint: 20px side padding, one primary button per screen, no filler

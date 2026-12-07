@@ -12,7 +12,7 @@ npx expo start          # dev menu
 npm run web             # web / PWA
 ```
 
-Needs Node 20+ and the Supabase keys in `.env.local` (ask Ehimen).
+Needs Node 20+ and the Supabase keys in `.env` (ask Ehimen).
 
 ## Where things live
 
