@@ -48,7 +48,7 @@ Claude Code writes the code. Chat Claude writes one complete prompt per stage; E
 
 Work on the branch named at the top of `FitApp-Build.md` for the current stage. Never master. Commit when done, do not push unless asked.
 
-End commit messages with `Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>`.
+Every commit is authored by Ehimen David <emperordavidehimen@gmail.com>, with no `Co-Authored-By` line at all. The agent writes the code, but the commit stands under Ehimen's name. Before committing, check the repo's `user.name` and `user.email` match.
 
 ## When something is unclear
 
