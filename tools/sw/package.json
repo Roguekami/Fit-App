@@ -1,0 +1,9 @@
+{
+  "name": "fitapp-sw-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Service worker build tool, kept apart so it cannot change the app dependency tree",
+  "devDependencies": {
+    "workbox-build": "7.4.1"
+  }
+}
